@@ -1,0 +1,151 @@
+{
+ "train": 560,
+ "validation": 80,
+ "rmsMm": 1.0307386382548729,
+ "spreadMm": 1.6134346747411756,
+ "styles": [
+  "short-straight",
+  "shoulder-straight",
+  "long-straight",
+  "short-wavy",
+  "shoulder-wavy",
+  "long-wavy",
+  "short-curly",
+  "long-curly",
+  "coily",
+  "ponytail",
+  "bun",
+  "shoulder-bangs"
+ ],
+ "measures": {
+  "face_width": {
+   "r2": 0.853,
+   "sd": 0.02165
+  },
+  "jaw_width": {
+   "r2": 0.611,
+   "sd": 0.0246
+  },
+  "lower_jaw_width": {
+   "r2": 0.613,
+   "sd": 0.02015
+  },
+  "chin_width": {
+   "r2": 0.285,
+   "sd": 0.01708
+  },
+  "chin_height": {
+   "r2": 0.835,
+   "sd": 0.01033
+  },
+  "lower_face": {
+   "r2": 0.769,
+   "sd": 0.01098
+  },
+  "cheek_width": {
+   "r2": 0.178,
+   "sd": 0.02506
+  },
+  "mid_cheek": {
+   "r2": 0.139,
+   "sd": 0.018
+  },
+  "eye_width": {
+   "r2": 0.599,
+   "sd": 0.00733
+  },
+  "eye_aspect": {
+   "r2": 0.666,
+   "sd": 0.01853
+  },
+  "eye_spacing": {
+   "r2": 0.701,
+   "sd": 0.01068
+  },
+  "eye_tilt": {
+   "r2": 0.661,
+   "sd": 0.02103
+  },
+  "eye_position": {
+   "r2": 0.808,
+   "sd": 0.00734
+  },
+  "nose_width": {
+   "r2": 0.618,
+   "sd": 0.01609
+  },
+  "nose_length": {
+   "r2": 0.562,
+   "sd": 0.01048
+  },
+  "nose_bridge": {
+   "r2": 0.348,
+   "sd": 0.00792
+  },
+  "mouth_width": {
+   "r2": 0.713,
+   "sd": 0.01127
+  },
+  "mouth_position": {
+   "r2": 0.827,
+   "sd": 0.00974
+  },
+  "mouth_corners": {
+   "r2": 0.398,
+   "sd": 0.00652
+  },
+  "upper_lip": {
+   "r2": 0.612,
+   "sd": 0.00801
+  },
+  "lower_lip": {
+   "r2": 0.79,
+   "sd": 0.00703
+  },
+  "brow_height": {
+   "r2": 0.631,
+   "sd": 0.00502
+  },
+  "brow_angle": {
+   "r2": 0.62,
+   "sd": 0.04115
+  },
+  "brow_arch": {
+   "r2": 0.586,
+   "sd": 0.006
+  },
+  "brow_thickness": {
+   "r2": 0.578,
+   "sd": 0.00298
+  },
+  "nose_projection_depth": {
+   "r2": 0.192,
+   "sd": 0.02579
+  },
+  "chin_prominence_depth": {
+   "r2": 0.188,
+   "sd": 0.02673
+  }
+ },
+ "colourSd": {
+  "skin": 0.1069874972252125,
+  "lips": 0.11593109453320746,
+  "iris": 0.676524642124143,
+  "brow": 0.30659496541195563,
+  "hair": 0.4305852187200185
+ },
+ "colourR2": {
+  "skin": 0.97,
+  "lips": 0.966,
+  "iris": -0.017,
+  "brow": 0.949,
+  "hair": 0.899
+ },
+ "hairAccuracyValidation": 0.9,
+ "hairAttr": {
+  "part": 0.866,
+  "volumeScale": -0.131,
+  "lengthScale": -0.674,
+  "highlightAmount": -0.347
+ }
+}

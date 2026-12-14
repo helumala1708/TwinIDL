@@ -1,0 +1,2451 @@
+{
+ "source": "assets/master/kannamma_master.blend, object Human",
+ "note": "Measurements are exact; categories are assigned by rule from the name and the measured region. The Basis key is excluded.",
+ "nonExpressionCounts": {
+  "Body proportions": 38,
+  "Helper": 2,
+  "Identity": 70,
+  "Unsupported": 74,
+  "Corrective": 14
+ },
+ "expressionPrefixKeys": 37,
+ "nearDuplicates": [
+  [
+   "$md-$as-$fe-$ch",
+   "$md-$ca-$fe-$ch",
+   0.9997
+  ],
+  [
+   "$md-$as-$fe-$ch",
+   "$md-$af-$fe-$ch",
+   0.9988
+  ],
+  [
+   "$md-$ca-$fe-$ch",
+   "$md-$af-$fe-$ch",
+   0.9993
+  ],
+  [
+   "$md-$fe-$yn-min$mu-$av$wg-min$hg",
+   "$md-$fe-$yn-$av$mu-$av$wg-min$hg",
+   1.0
+  ],
+  [
+   "$md-$fe-$yn-min$mu-$av$wg-min$hg",
+   "P6_BodyScale",
+   0.9957
+  ],
+  [
+   "$md-$fe-$yn-$av$mu-$av$wg-min$hg",
+   "P6_BodyScale",
+   0.9957
+  ],
+  [
+   "$md-$fe-$yn-min$mu-$av$wg-$avcup-max$fi",
+   "$md-$fe-$yn-$av$mu-$av$wg-$avcup-max$fi",
+   0.9999
+  ],
+  [
+   "$md-$fe-$ch-min$mu-$av$wg-$id$pr",
+   "$md-$fe-$ch-$av$mu-$av$wg-$id$pr",
+   0.9993
+  ],
+  [
+   "$md-$fe-$yn-min$mu-min$wg-$id$pr",
+   "$md-$fe-$yn-min$mu-$av$wg-$id$pr",
+   0.9984
+  ],
+  [
+   "$md-$fe-$yn-min$mu-min$wg-$id$pr",
+   "$md-$fe-$yn-$av$mu-min$wg-$id$pr",
+   0.9962
+  ],
+  [
+   "$md-$fe-$yn-min$mu-min$wg-$id$pr",
+   "$md-$fe-$yn-$av$mu-$av$wg-$id$pr",
+   0.9986
+  ],
+  [
+   "$md-$fe-$yn-min$mu-$av$wg-$id$pr",
+   "$md-$fe-$yn-$av$mu-min$wg-$id$pr",
+   0.9965
+  ],
+  [
+   "$md-$fe-$yn-min$mu-$av$wg-$id$pr",
+   "$md-$fe-$yn-$av$mu-$av$wg-$id$pr",
+   0.9998
+  ],
+  [
+   "$md-$fe-$yn-$av$mu-min$wg-$id$pr",
+   "$md-$fe-$yn-$av$mu-$av$wg-$id$pr",
+   0.9967
+  ],
+  [
+   "measure-shoulder-dist-decr",
+   "torso-vshape-decr",
+   0.9979
+  ],
+  [
+   "R_Face",
+   "R_Face_ORIG",
+   0.9999
+  ],
+  [
+   "X_LipPress",
+   "X_V_MBP",
+   1.0
+  ]
+ ],
+ "keys": [
+  {
+   "name": "$md-$as-$fe-$ch",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.032,
+   "muted": false,
+   "maxMm": 457.52,
+   "vertices": 20951
+  },
+  {
+   "name": "$md-$as-$fe-$yn",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.166,
+   "muted": false,
+   "maxMm": 174.57,
+   "vertices": 20943
+  },
+  {
+   "name": "$md-$ca-$fe-$ch",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.087,
+   "muted": false,
+   "maxMm": 422.39,
+   "vertices": 20943
+  },
+  {
+   "name": "$md-$ca-$fe-$yn",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.458,
+   "muted": false,
+   "maxMm": 95.55,
+   "vertices": 20943
+  },
+  {
+   "name": "$md-$af-$fe-$ch",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.04,
+   "muted": false,
+   "maxMm": 383.36,
+   "vertices": 20943
+  },
+  {
+   "name": "$md-$af-$fe-$yn",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.208,
+   "muted": false,
+   "maxMm": 92.65,
+   "vertices": 20951
+  },
+  {
+   "name": "$md-universal-$fe-$ch-min$mu-$av$wg",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.039,
+   "muted": false,
+   "maxMm": 17.86,
+   "vertices": 14573
+  },
+  {
+   "name": "$md-universal-$fe-$ch-$av$mu-min$wg",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.018,
+   "muted": false,
+   "maxMm": 15.12,
+   "vertices": 6725
+  },
+  {
+   "name": "$md-universal-$fe-$ch-$av$mu-$av$wg",
+   "category": "Helper",
+   "reason": "no geometric effect",
+   "reuse": false,
+   "value": 0.094,
+   "muted": false,
+   "maxMm": 0.0,
+   "vertices": 0
+  },
+  {
+   "name": "$md-universal-$fe-$yn-min$mu-min$wg",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.038,
+   "muted": false,
+   "maxMm": 68.56,
+   "vertices": 20703
+  },
+  {
+   "name": "$md-universal-$fe-$yn-min$mu-$av$wg",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.206,
+   "muted": false,
+   "maxMm": 34.11,
+   "vertices": 5152
+  },
+  {
+   "name": "$md-universal-$fe-$yn-$av$mu-min$wg",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.092,
+   "muted": false,
+   "maxMm": 30.22,
+   "vertices": 6968
+  },
+  {
+   "name": "$md-universal-$fe-$yn-$av$mu-$av$wg",
+   "category": "Helper",
+   "reason": "no geometric effect",
+   "reuse": false,
+   "value": 0.495,
+   "muted": false,
+   "maxMm": 0.0,
+   "vertices": 0
+  },
+  {
+   "name": "$md-$fe-$yn-min$mu-$av$wg-min$hg",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.017,
+   "muted": false,
+   "maxMm": 367.69,
+   "vertices": 20943
+  },
+  {
+   "name": "$md-$fe-$yn-$av$mu-$av$wg-min$hg",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.04,
+   "muted": false,
+   "maxMm": 367.69,
+   "vertices": 20943
+  },
+  {
+   "name": "$md-$fe-$ch-$av$mu-$av$wg-$avcup-max$fi",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.019,
+   "muted": false,
+   "maxMm": 5.86,
+   "vertices": 270
+  },
+  {
+   "name": "$md-$fe-$yn-min$mu-$av$wg-$avcup-max$fi",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.041,
+   "muted": false,
+   "maxMm": 8.18,
+   "vertices": 284
+  },
+  {
+   "name": "$md-$fe-$yn-$av$mu-min$wg-$avcup-max$fi",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.018,
+   "muted": false,
+   "maxMm": 7.57,
+   "vertices": 210
+  },
+  {
+   "name": "$md-$fe-$yn-$av$mu-$av$wg-$avcup-max$fi",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.098,
+   "muted": false,
+   "maxMm": 8.18,
+   "vertices": 280
+  },
+  {
+   "name": "$md-$fe-$ch-min$mu-$av$wg-$id$pr",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.019,
+   "muted": false,
+   "maxMm": 49.6,
+   "vertices": 20851
+  },
+  {
+   "name": "$md-$fe-$ch-$av$mu-$av$wg-$id$pr",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.046,
+   "muted": false,
+   "maxMm": 49.6,
+   "vertices": 20851
+  },
+  {
+   "name": "$md-$fe-$yn-min$mu-min$wg-$id$pr",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.019,
+   "muted": false,
+   "maxMm": 49.72,
+   "vertices": 20851
+  },
+  {
+   "name": "$md-$fe-$yn-min$mu-$av$wg-$id$pr",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.101,
+   "muted": false,
+   "maxMm": 49.79,
+   "vertices": 20851
+  },
+  {
+   "name": "$md-$fe-$yn-$av$mu-min$wg-$id$pr",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.045,
+   "muted": false,
+   "maxMm": 49.79,
+   "vertices": 20851
+  },
+  {
+   "name": "$md-$fe-$yn-$av$mu-$av$wg-$id$pr",
+   "category": "Body proportions",
+   "reason": "MPFB macro: moves head and body together",
+   "reuse": false,
+   "value": 0.243,
+   "muted": false,
+   "maxMm": 49.79,
+   "vertices": 20851
+  },
+  {
+   "name": "head-oval",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.55,
+   "muted": false,
+   "maxMm": 15.87,
+   "vertices": 2461
+  },
+  {
+   "name": "head-round",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.25,
+   "muted": false,
+   "maxMm": 12.3,
+   "vertices": 2292
+  },
+  {
+   "name": "head-fat-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 14.23,
+   "vertices": 805
+  },
+  {
+   "name": "forehead-scale-vert-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.4,
+   "muted": false,
+   "maxMm": 21.8,
+   "vertices": 320
+  },
+  {
+   "name": "head-age-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.15,
+   "muted": false,
+   "maxMm": 3.28,
+   "vertices": 3813
+  },
+  {
+   "name": "l-cheek-volume-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 9.46,
+   "vertices": 443
+  },
+  {
+   "name": "r-cheek-volume-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 9.46,
+   "vertices": 436
+  },
+  {
+   "name": "l-cheek-inner-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.25,
+   "muted": false,
+   "maxMm": 8.2,
+   "vertices": 199
+  },
+  {
+   "name": "r-cheek-inner-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.25,
+   "muted": false,
+   "maxMm": 8.2,
+   "vertices": 202
+  },
+  {
+   "name": "l-cheek-bones-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.1,
+   "muted": false,
+   "maxMm": 8.1,
+   "vertices": 59
+  },
+  {
+   "name": "r-cheek-bones-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.1,
+   "muted": false,
+   "maxMm": 8.1,
+   "vertices": 59
+  },
+  {
+   "name": "chin-width-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.45,
+   "muted": false,
+   "maxMm": 5.11,
+   "vertices": 239
+  },
+  {
+   "name": "chin-bones-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.7,
+   "muted": false,
+   "maxMm": 8.51,
+   "vertices": 178
+  },
+  {
+   "name": "chin-prominent-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 11.9,
+   "vertices": 184
+  },
+  {
+   "name": "chin-height-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 20.5,
+   "vertices": 601
+  },
+  {
+   "name": "chin-height-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.55,
+   "muted": false,
+   "maxMm": 9.9,
+   "vertices": 379
+  },
+  {
+   "name": "l-eye-scale-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 1.4,
+   "muted": false,
+   "maxMm": 2.59,
+   "vertices": 594
+  },
+  {
+   "name": "r-eye-scale-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 1.4,
+   "muted": false,
+   "maxMm": 2.59,
+   "vertices": 586
+  },
+  {
+   "name": "l-eye-height2-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.9,
+   "vertices": 358
+  },
+  {
+   "name": "r-eye-height2-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.9,
+   "vertices": 306
+  },
+  {
+   "name": "l-eye-corner2-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.9,
+   "muted": false,
+   "maxMm": 2.5,
+   "vertices": 216
+  },
+  {
+   "name": "r-eye-corner2-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.9,
+   "muted": false,
+   "maxMm": 2.5,
+   "vertices": 201
+  },
+  {
+   "name": "l-eye-trans-in",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.15,
+   "muted": false,
+   "maxMm": 3.4,
+   "vertices": 694
+  },
+  {
+   "name": "r-eye-trans-in",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.15,
+   "muted": false,
+   "maxMm": 3.4,
+   "vertices": 687
+  },
+  {
+   "name": "l-eye-eyefold-down",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.6,
+   "muted": false,
+   "maxMm": 3.95,
+   "vertices": 54
+  },
+  {
+   "name": "r-eye-eyefold-down",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.6,
+   "muted": false,
+   "maxMm": 3.95,
+   "vertices": 54
+  },
+  {
+   "name": "l-eye-bag-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.6,
+   "muted": false,
+   "maxMm": 2.16,
+   "vertices": 44
+  },
+  {
+   "name": "r-eye-bag-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.6,
+   "muted": false,
+   "maxMm": 2.16,
+   "vertices": 44
+  },
+  {
+   "name": "eyebrows-angle-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 8.08,
+   "vertices": 270
+  },
+  {
+   "name": "eyebrows-trans-down",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 8.4,
+   "vertices": 368
+  },
+  {
+   "name": "nose-scale-vert-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 1.1,
+   "muted": false,
+   "maxMm": 7.7,
+   "vertices": 434
+  },
+  {
+   "name": "nose-scale-horiz-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.4,
+   "muted": false,
+   "maxMm": 4.6,
+   "vertices": 395
+  },
+  {
+   "name": "nose-point-width-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.2,
+   "muted": false,
+   "maxMm": 2.41,
+   "vertices": 64
+  },
+  {
+   "name": "nose-volume-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.15,
+   "muted": false,
+   "maxMm": 7.7,
+   "vertices": 48
+  },
+  {
+   "name": "nose-point-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.2,
+   "muted": false,
+   "maxMm": 4.6,
+   "vertices": 77
+  },
+  {
+   "name": "nose-hump-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 3.33,
+   "vertices": 28
+  },
+  {
+   "name": "mouth-upperlip-volume-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.2,
+   "muted": false,
+   "maxMm": 2.97,
+   "vertices": 633
+  },
+  {
+   "name": "mouth-lowerlip-volume-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 4.79,
+   "vertices": 570
+  },
+  {
+   "name": "mouth-cupidsbow-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.9,
+   "muted": false,
+   "maxMm": 3.04,
+   "vertices": 395
+  },
+  {
+   "name": "mouth-angles-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 5.3,
+   "vertices": 1584
+  },
+  {
+   "name": "mouth-dimples-in",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 2.26,
+   "vertices": 78
+  },
+  {
+   "name": "neck-scale-horiz-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.25,
+   "muted": false,
+   "maxMm": 11.9,
+   "vertices": 544
+  },
+  {
+   "name": "neck-scale-depth-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.2,
+   "muted": false,
+   "maxMm": 12.0,
+   "vertices": 845
+  },
+  {
+   "name": "measure-neck-circ-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 10.93,
+   "vertices": 479
+  },
+  {
+   "name": "head-fat-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.5,
+   "muted": false,
+   "maxMm": 7.43,
+   "vertices": 929
+  },
+  {
+   "name": "nose-flaring-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.7,
+   "muted": false,
+   "maxMm": 3.22,
+   "vertices": 176
+  },
+  {
+   "name": "nose-nostrils-width-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.7,
+   "muted": false,
+   "maxMm": 2.43,
+   "vertices": 306
+  },
+  {
+   "name": "mouth-scale-depth-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 1.25,
+   "muted": false,
+   "maxMm": 4.0,
+   "vertices": 1871
+  },
+  {
+   "name": "mouth-upperlip-volume-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.1,
+   "muted": false,
+   "maxMm": 2.31,
+   "vertices": 430
+  },
+  {
+   "name": "mouth-lowerlip-volume-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.32,
+   "vertices": 271
+  },
+  {
+   "name": "mouth-scale-horiz-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 6.2,
+   "vertices": 2556
+  },
+  {
+   "name": "mouth-upperlip-height-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 3.5,
+   "vertices": 793
+  },
+  {
+   "name": "P5B_Sculpt",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.19,
+   "vertices": 2333
+  },
+  {
+   "name": "head-scale-horiz-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.24,
+   "muted": false,
+   "maxMm": 17.0,
+   "vertices": 6967
+  },
+  {
+   "name": "l-eye-height1-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 1.93,
+   "vertices": 141
+  },
+  {
+   "name": "r-eye-height1-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 1.93,
+   "vertices": 122
+  },
+  {
+   "name": "l-eye-height3-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.12,
+   "muted": false,
+   "maxMm": 2.2,
+   "vertices": 294
+  },
+  {
+   "name": "r-eye-height3-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.12,
+   "muted": false,
+   "maxMm": 2.2,
+   "vertices": 259
+  },
+  {
+   "name": "l-eye-height2-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.1,
+   "vertices": 472
+  },
+  {
+   "name": "r-eye-height2-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.1,
+   "vertices": 472
+  },
+  {
+   "name": "l-cheek-trans-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 7.67,
+   "vertices": 90
+  },
+  {
+   "name": "r-cheek-trans-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 7.67,
+   "vertices": 80
+  },
+  {
+   "name": "mouth-lowerlip-height-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.35,
+   "muted": false,
+   "maxMm": 4.6,
+   "vertices": 509
+  },
+  {
+   "name": "mouth-laugh-lines-in",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.44,
+   "vertices": 190
+  },
+  {
+   "name": "mouth-scale-horiz-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 6.2,
+   "vertices": 2711
+  },
+  {
+   "name": "mouth-lowerlip-middle-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.2,
+   "muted": false,
+   "maxMm": 5.0,
+   "vertices": 241
+  },
+  {
+   "name": "head-angle-in",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 17.41,
+   "vertices": 5626
+  },
+  {
+   "name": "head-invertedtriangular",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.3,
+   "muted": false,
+   "maxMm": 8.01,
+   "vertices": 3583
+  },
+  {
+   "name": "l-eye-trans-out",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.4,
+   "muted": false,
+   "maxMm": 4.6,
+   "vertices": 822
+  },
+  {
+   "name": "r-eye-trans-out",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.4,
+   "muted": false,
+   "maxMm": 4.6,
+   "vertices": 822
+  },
+  {
+   "name": "nose-trans-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.4,
+   "muted": false,
+   "maxMm": 4.1,
+   "vertices": 861
+  },
+  {
+   "name": "head-scale-vert-decr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.25,
+   "muted": false,
+   "maxMm": 23.1,
+   "vertices": 7078
+  },
+  {
+   "name": "mouth-trans-up",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.7,
+   "muted": false,
+   "maxMm": 6.48,
+   "vertices": 2624
+  },
+  {
+   "name": "mouth-upperlip-height-incr",
+   "category": "Identity",
+   "reason": "native MPFB facial target",
+   "reuse": true,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.4,
+   "vertices": 752
+  },
+  {
+   "name": "measure-shoulder-dist-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.8,
+   "muted": false,
+   "maxMm": 13.5,
+   "vertices": 5878
+  },
+  {
+   "name": "torso-vshape-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.4,
+   "muted": false,
+   "maxMm": 26.7,
+   "vertices": 6342
+  },
+  {
+   "name": "torso-scale-horiz-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.12,
+   "muted": false,
+   "maxMm": 33.8,
+   "vertices": 7774
+  },
+  {
+   "name": "neck-scale-vert-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.25,
+   "muted": false,
+   "maxMm": 38.0,
+   "vertices": 7877
+  },
+  {
+   "name": "measure-neck-height-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.1,
+   "muted": false,
+   "maxMm": 30.0,
+   "vertices": 7283
+  },
+  {
+   "name": "measure-waist-circ-decr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.45,
+   "muted": false,
+   "maxMm": 32.3,
+   "vertices": 1423
+  },
+  {
+   "name": "hip-scale-horiz-incr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.18,
+   "muted": false,
+   "maxMm": 39.6,
+   "vertices": 2112
+  },
+  {
+   "name": "P6_BodyScale",
+   "category": "Body proportions",
+   "reason": "custom key, mostly below the head",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 168.11,
+   "vertices": 20951
+  },
+  {
+   "name": "hip-scale-depth-incr",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 0.1,
+   "muted": false,
+   "maxMm": 39.6,
+   "vertices": 2534
+  },
+  {
+   "name": "P8_Sculpt",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 10.19,
+   "vertices": 5466
+  },
+  {
+   "name": "R_Face",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 26.89,
+   "vertices": 7229
+  },
+  {
+   "name": "R_Neck",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 20.0,
+   "vertices": 7417
+  },
+  {
+   "name": "R_Hourglass",
+   "category": "Body proportions",
+   "reason": "custom key, mostly below the head",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 14.09,
+   "vertices": 1507
+  },
+  {
+   "name": "R_BustSoft",
+   "category": "Body proportions",
+   "reason": "body target or neck fit",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.83,
+   "vertices": 444
+  },
+  {
+   "name": "R_LipRefine",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.3,
+   "vertices": 2009
+  },
+  {
+   "name": "R_FaceID",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 8.49,
+   "vertices": 3896
+  },
+  {
+   "name": "R_JawV3",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 8.97,
+   "vertices": 2600
+  },
+  {
+   "name": "R_SmoothV3",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 5.81,
+   "vertices": 3174
+  },
+  {
+   "name": "R_AlmondV3",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 0.84,
+   "vertices": 292
+  },
+  {
+   "name": "R_SmileV3",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 0.77,
+   "vertices": 1376
+  },
+  {
+   "name": "R_ProfileV3",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 5.5,
+   "vertices": 448
+  },
+  {
+   "name": "R_Smooth2V3",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 6.4,
+   "vertices": 2644
+  },
+  {
+   "name": "R_NeutralV3",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.09,
+   "vertices": 1439
+  },
+  {
+   "name": "R_RingV3",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.79,
+   "vertices": 833
+  },
+  {
+   "name": "X_BlinkLeft",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 14.48,
+   "vertices": 294
+  },
+  {
+   "name": "X_BlinkRight",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 14.88,
+   "vertices": 296
+  },
+  {
+   "name": "X_BrowUpL",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 3.06,
+   "vertices": 629
+  },
+  {
+   "name": "X_BrowDownL",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.04,
+   "vertices": 577
+  },
+  {
+   "name": "X_BrowUpR",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 3.06,
+   "vertices": 629
+  },
+  {
+   "name": "X_BrowDownR",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.04,
+   "vertices": 577
+  },
+  {
+   "name": "X_JawOpen",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 22.79,
+   "vertices": 3124
+  },
+  {
+   "name": "X_SmileGentle",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 3.54,
+   "vertices": 2839
+  },
+  {
+   "name": "X_CheekRaiseL",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 1.04,
+   "vertices": 1578
+  },
+  {
+   "name": "X_CheekRaiseR",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 1.03,
+   "vertices": 1570
+  },
+  {
+   "name": "X_LipPress",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 0.96,
+   "vertices": 2069
+  },
+  {
+   "name": "X_V_MBP",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 0.96,
+   "vertices": 2069
+  },
+  {
+   "name": "X_MouthClose",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 20.97,
+   "vertices": 900
+  },
+  {
+   "name": "X_SmileLeft",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 3.41,
+   "vertices": 1702
+  },
+  {
+   "name": "X_SmileRight",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 3.44,
+   "vertices": 1692
+  },
+  {
+   "name": "X_LipPucker",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 7.77,
+   "vertices": 2939
+  },
+  {
+   "name": "X_LipFunnel",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 5.51,
+   "vertices": 2930
+  },
+  {
+   "name": "X_MouthWide",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.25,
+   "vertices": 1690
+  },
+  {
+   "name": "X_UpperLipRaise",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.24,
+   "vertices": 1799
+  },
+  {
+   "name": "X_LowerLipDepress",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.43,
+   "vertices": 1425
+  },
+  {
+   "name": "X_LowerLipTuck",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 3.41,
+   "vertices": 1501
+  },
+  {
+   "name": "X_SquintLeft",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 8.82,
+   "vertices": 1426
+  },
+  {
+   "name": "X_EyeWideLeft",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 8.09,
+   "vertices": 255
+  },
+  {
+   "name": "X_SquintRight",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 9.17,
+   "vertices": 1332
+  },
+  {
+   "name": "X_EyeWideRight",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 8.25,
+   "vertices": 254
+  },
+  {
+   "name": "X_BrowInnerUp",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.96,
+   "vertices": 537
+  },
+  {
+   "name": "X_BrowOuterUpLeft",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.84,
+   "vertices": 325
+  },
+  {
+   "name": "X_BrowDownLeft",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.24,
+   "vertices": 653
+  },
+  {
+   "name": "X_BrowOuterUpRight",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.84,
+   "vertices": 325
+  },
+  {
+   "name": "X_BrowDownRight",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.24,
+   "vertices": 653
+  },
+  {
+   "name": "R_FaceV5",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 6.25,
+   "vertices": 2559
+  },
+  {
+   "name": "R_LidAlert",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.09,
+   "vertices": 319
+  },
+  {
+   "name": "X_LidSmileLeft",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 8.29,
+   "vertices": 212
+  },
+  {
+   "name": "X_LidSmileRight",
+   "category": "Expression",
+   "reason": "expression target",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 8.28,
+   "vertices": 196
+  },
+  {
+   "name": "X_BlinkLeftMid",
+   "category": "Corrective",
+   "reason": "blink corrective",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 6.63,
+   "vertices": 224
+  },
+  {
+   "name": "X_BlinkRightMid",
+   "category": "Corrective",
+   "reason": "blink corrective",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 6.89,
+   "vertices": 213
+  },
+  {
+   "name": "R_LidShape",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 0.35,
+   "vertices": 250
+  },
+  {
+   "name": "R_CheekV14",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.04,
+   "vertices": 1048
+  },
+  {
+   "name": "R_HeadV15",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 7.41,
+   "vertices": 6102
+  },
+  {
+   "name": "R_CheekV16",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.5,
+   "vertices": 547
+  },
+  {
+   "name": "R_NoseLipV18",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 9.67,
+   "vertices": 2143
+  },
+  {
+   "name": "Nose_Fix",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 4.72,
+   "vertices": 1093
+  },
+  {
+   "name": "Lips_Fix",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 17.98,
+   "vertices": 2832
+  },
+  {
+   "name": "Cheeks_Fix",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.88,
+   "vertices": 1286
+  },
+  {
+   "name": "Chin_Fix",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 6.39,
+   "vertices": 1729
+  },
+  {
+   "name": "Lip_Width",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.55,
+   "vertices": 2498
+  },
+  {
+   "name": "Lip_Volume",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 0.6,
+   "vertices": 390
+  },
+  {
+   "name": "Lip_Back",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.2,
+   "vertices": 2765
+  },
+  {
+   "name": "Smile",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.2,
+   "muted": false,
+   "maxMm": 0.97,
+   "vertices": 1998
+  },
+  {
+   "name": "Smooth_Fix",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.0,
+   "vertices": 1413
+  },
+  {
+   "name": "Mouth_Width",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 6.86,
+   "vertices": 3430
+  },
+  {
+   "name": "Lower_Lip_Full",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": -0.75,
+   "muted": false,
+   "maxMm": 3.0,
+   "vertices": 2318
+  },
+  {
+   "name": "Upper_Lip_Full",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.01,
+   "vertices": 2607
+  },
+  {
+   "name": "Lip_Line_Down",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.1,
+   "muted": false,
+   "maxMm": 1.0,
+   "vertices": 1419
+  },
+  {
+   "name": "Upper_Lip_Thick",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.75,
+   "muted": false,
+   "maxMm": 1.0,
+   "vertices": 920
+  },
+  {
+   "name": "Upper_Lip_Tuck",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 1.04,
+   "vertices": 609
+  },
+  {
+   "name": "Lip_Smooth",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 0.6,
+   "vertices": 977
+  },
+  {
+   "name": "Mouth_Restore",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 5.64,
+   "vertices": 2132
+  },
+  {
+   "name": "X_LipOptA",
+   "category": "Helper",
+   "reason": "lip shape option, not an expression",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 3.01,
+   "vertices": 2311
+  },
+  {
+   "name": "X_LipOptB",
+   "category": "Helper",
+   "reason": "lip shape option, not an expression",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 4.19,
+   "vertices": 2113
+  },
+  {
+   "name": "X_LipOptC",
+   "category": "Helper",
+   "reason": "lip shape option, not an expression",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 6.18,
+   "vertices": 2531
+  },
+  {
+   "name": "Lip_V27",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.54,
+   "vertices": 2463
+  },
+  {
+   "name": "Cheek_V29",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.2,
+   "vertices": 93
+  },
+  {
+   "name": "Groove_V30",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.5,
+   "vertices": 55
+  },
+  {
+   "name": "R_Face_ORIG",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.0,
+   "muted": true,
+   "maxMm": 26.89,
+   "vertices": 7229
+  },
+  {
+   "name": "Socket_V33",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.44,
+   "vertices": 424
+  },
+  {
+   "name": "Lip_V38",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.44,
+   "vertices": 2283
+  },
+  {
+   "name": "Lip_V39",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.36,
+   "vertices": 1412
+  },
+  {
+   "name": "Lip_V41_Volume",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.5,
+   "muted": false,
+   "maxMm": 4.72,
+   "vertices": 520
+  },
+  {
+   "name": "Lip_V42_Polish",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 0.58,
+   "vertices": 317
+  },
+  {
+   "name": "Fill_V44",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.46,
+   "vertices": 831
+  },
+  {
+   "name": "Fill_V45",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 4.79,
+   "vertices": 796
+  },
+  {
+   "name": "Valley_V46",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.77,
+   "vertices": 547
+  },
+  {
+   "name": "Untangle_V47",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 5.0,
+   "vertices": 802
+  },
+  {
+   "name": "Nose_V47",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 6.22,
+   "vertices": 486
+  },
+  {
+   "name": "Fix_V48",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.5,
+   "vertices": 1377
+  },
+  {
+   "name": "Contact_V51",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.2,
+   "vertices": 145
+  },
+  {
+   "name": "Lip_V52",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.2,
+   "vertices": 141
+  },
+  {
+   "name": "Fix_V53",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.0,
+   "vertices": 433
+  },
+  {
+   "name": "Lip_V54",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.0,
+   "vertices": 322
+  },
+  {
+   "name": "Face_V54",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.85,
+   "vertices": 1071
+  },
+  {
+   "name": "Nose_V55",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.67,
+   "vertices": 511
+  },
+  {
+   "name": "Philtrum_V55",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.5,
+   "vertices": 238
+  },
+  {
+   "name": "Lip_V56",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.7,
+   "vertices": 1054
+  },
+  {
+   "name": "Nose_V56",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.94,
+   "vertices": 451
+  },
+  {
+   "name": "Lip_V57",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.0,
+   "vertices": 1042
+  },
+  {
+   "name": "Nose_V57",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.23,
+   "vertices": 422
+  },
+  {
+   "name": "Nose_V58",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 5.8,
+   "vertices": 342
+  },
+  {
+   "name": "Crease_V58",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.21,
+   "vertices": 235
+  },
+  {
+   "name": "Lip_V60",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.68,
+   "vertices": 1463
+  },
+  {
+   "name": "Nostril_V61",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.54,
+   "vertices": 90
+  },
+  {
+   "name": "Wing_V61",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.55,
+   "vertices": 318
+  },
+  {
+   "name": "Crease_V61",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.13,
+   "vertices": 179
+  },
+  {
+   "name": "Philtrum_V61",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.5,
+   "vertices": 178
+  },
+  {
+   "name": "Contact_V61",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 0.9,
+   "vertices": 170
+  },
+  {
+   "name": "Nose_V64",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 11.58,
+   "vertices": 438
+  },
+  {
+   "name": "V67_Orbital",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.0,
+   "vertices": 406
+  },
+  {
+   "name": "V67_Cheeks",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.16,
+   "vertices": 187
+  },
+  {
+   "name": "V67_Lids",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.11,
+   "vertices": 341
+  },
+  {
+   "name": "V67_Nostrils",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 14.8,
+   "vertices": 331
+  },
+  {
+   "name": "V68_MouthDown",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.72,
+   "vertices": 2583
+  },
+  {
+   "name": "V68_Philtrum",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 0.68,
+   "vertices": 139
+  },
+  {
+   "name": "V69_Smooth",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.0,
+   "vertices": 12459
+  },
+  {
+   "name": "V69_Lips",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 0.0,
+   "muted": false,
+   "maxMm": 2.29,
+   "vertices": 2416
+  },
+  {
+   "name": "V69_Chin",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.71,
+   "vertices": 9502
+  },
+  {
+   "name": "V69_EyesBack",
+   "category": "Corrective",
+   "reason": "custom repair of the approved face",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.2,
+   "vertices": 840
+  },
+  {
+   "name": "V70_EyeLine",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 3.0,
+   "vertices": 216
+  },
+  {
+   "name": "Mouth_Position_5mm",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 5.3,
+   "vertices": 2872
+  },
+  {
+   "name": "Philtrum_Anatomy",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 2.54,
+   "vertices": 383
+  },
+  {
+   "name": "Nose_Refinement",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.2,
+   "vertices": 864
+  },
+  {
+   "name": "Lip_Refinement",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 1.19,
+   "vertices": 1000
+  },
+  {
+   "name": "Orbital_Reconstruction",
+   "category": "Unsupported",
+   "reason": "custom sculpt that forms the approved look; must keep its value",
+   "reuse": false,
+   "value": 1.0,
+   "muted": false,
+   "maxMm": 6.89,
+   "vertices": 920
+  }
+ ]
+}

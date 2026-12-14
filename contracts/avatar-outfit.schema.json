@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kannamma/avatar-outfit",
+  "title": "AvatarOutfit",
+  "description": "What the avatar wears. Separate from identity, so wardrobe can change it safely.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "avatarId",
+    "garments",
+    "accessories"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "avatarId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "garments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "slot",
+          "itemId"
+        ],
+        "properties": {
+          "slot": {
+            "enum": [
+              "top",
+              "outer",
+              "bottom",
+              "full",
+              "legwear",
+              "footwear"
+            ]
+          },
+          "itemId": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "accessories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "slot",
+          "itemId"
+        ],
+        "properties": {
+          "slot": {
+            "enum": [
+              "ears",
+              "neck",
+              "wrist",
+              "hands",
+              "head",
+              "face",
+              "waist"
+            ]
+          },
+          "itemId": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 0
+    }
+  }
+}

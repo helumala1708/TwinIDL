@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "rebel",
+  "label": "Rebel",
+  "tagline": "Black and crimson. Unapologetic.",
+  "fierceness": 5,
+  "ui": {
+    "background": "#0b0809",
+    "surface": "#171113",
+    "surfaceAlt": "#231618",
+    "text": "#f7eded",
+    "textMuted": "#b89fa2",
+    "accent": "#d7263d",
+    "onAccent": "#ffffff",
+    "brandTwin": "#ffffff",
+    "brandIdl": "#e0324a",
+    "brandPlate": "#0b0809",
+    "border": "#43262b",
+    "radius": 2,
+    "displayFont": "Impact, sans-serif",
+    "bodyFont": "Segoe UI, sans-serif",
+    "scheme": "dark"
+  },
+  "environment": {
+    "status": "final",
+    "sceneId": "urban-loft",
+    "description": "Modern urban loft: exposed brick, neon, steel and dark leather",
+    "background": "#0d0708",
+    "fog": {
+      "color": "#0d0708",
+      "near": 9,
+      "far": 26
+    },
+    "floor": "#171214",
+    "props": []
+  },
+  "lighting": {
+    "exposure": 1.05,
+    "ambient": {
+      "sky": "#5a3338",
+      "ground": "#1a0f12",
+      "intensity": 1.5
+    },
+    "key": {
+      "color": "#ffd9d0",
+      "intensity": 1.5,
+      "position": [
+        -3,
+        5,
+        4
+      ]
+    },
+    "rim": {
+      "color": "#ff3350",
+      "intensity": 2.2,
+      "position": [
+        4,
+        3,
+        -3
+      ]
+    }
+  },
+  "materials": {
+    "metalness": 0.45,
+    "roughness": 0.5,
+    "surfaceFinish": "worn leather and steel"
+  },
+  "effects": {
+    "particles": "embers",
+    "count": 60,
+    "color": "#ff4b3a",
+    "speed": 0.5
+  },
+  "notification": {
+    "shape": "angular",
+    "motion": "snap",
+    "sound": null
+  },
+  "wardrobe": {
+    "feminine": [
+      {
+        "slot": "outer",
+        "itemId": "rebel-jacket",
+        "label": "Leather jacket"
+      },
+      {
+        "slot": "top",
+        "itemId": "rebel-top",
+        "label": "Dark fitted top"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "rebel-cargo",
+        "label": "Cargo pants"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "rebel-boots",
+        "label": "Boots"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "outer",
+        "itemId": "rebel-jacket",
+        "label": "Leather jacket"
+      },
+      {
+        "slot": "top",
+        "itemId": "rebel-tee",
+        "label": "Dark T-shirt"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "rebel-cargo",
+        "label": "Cargo trousers"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "rebel-boots",
+        "label": "Boots"
+      }
+    ]
+  },
+  "accessories": {
+    "feminine": [
+      {
+        "slot": "neck",
+        "itemId": "rebel-chain",
+        "label": "Chain necklace"
+      },
+      {
+        "slot": "wrist",
+        "itemId": "rebel-cuff",
+        "label": "Leather cuff"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "neck",
+        "itemId": "rebel-chain",
+        "label": "Dog tag chain"
+      },
+      {
+        "slot": "wrist",
+        "itemId": "rebel-cuff",
+        "label": "Leather cuff"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "maxUnsolicitedPerHour": 2,
+  "routineCooldownMinutes": 30,
+  "meetingLeadMinutes": 5,
+  "repeatAfterDismissal": false,
+  "quietHours": {
+    "enabled": true,
+    "start": "23:00",
+    "end": "07:00"
+  },
+  "maxLevelByCategory": {
+    "meeting": 2,
+    "task": 2,
+    "email": 1,
+    "briefing": 1
+  },
+  "urgentAlerts": {
+    "authorized": false,
+    "categories": [],
+    "allowInQuietHours": false,
+    "allowInFullscreen": false
+  }
+}

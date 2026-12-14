@@ -1,0 +1,32 @@
+{
+ "source": "synthetic average adult: MPFB feminine macro, equal race mix, no facial targets; measured by the same detector",
+ "measurements": {
+  "face_width": 0.9214042725915016,
+  "jaw_width": 0.7854144481993335,
+  "lower_jaw_width": 0.5542351045362863,
+  "chin_width": 0.1814288230865761,
+  "chin_height": 0.18844098537791584,
+  "lower_face": 0.4340540113524936,
+  "cheek_width": 0.8380115261809009,
+  "mid_cheek": 0.5844517582043693,
+  "eye_width": 0.19256740254524696,
+  "eye_aspect": 0.358872108021983,
+  "eye_spacing": 0.22493587902028678,
+  "eye_tilt": 0.1269995102398836,
+  "eye_position": 0.6880030523549583,
+  "nose_width": 0.27352520768926986,
+  "nose_length": 0.2855628009157552,
+  "nose_bridge": 0.0966579052961749,
+  "mouth_width": 0.37351738305430726,
+  "mouth_position": 0.28915144650968594,
+  "mouth_corners": -0.02506031130789628,
+  "upper_lip": 0.07572076189942592,
+  "lower_lip": 0.09885226866176473,
+  "brow_height": 0.11296138465348021,
+  "brow_angle": -0.13865097418325664,
+  "brow_arch": 0.037613541811668774,
+  "brow_thickness": 0.036312118039030734,
+  "nose_projection_depth": 0.18785850450407793,
+  "chin_prominence_depth": -0.157165594170708
+ }
+}

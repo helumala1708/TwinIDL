@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "noir",
+  "label": "Noir",
+  "tagline": "Midnight, silver, silence.",
+  "fierceness": 4,
+  "ui": {
+    "background": "#0c0d10",
+    "surface": "#15171c",
+    "surfaceAlt": "#1f2229",
+    "text": "#f1f3f6",
+    "textMuted": "#a3a9b4",
+    "accent": "#c9ced8",
+    "onAccent": "#0c0d10",
+    "brandTwin": "#ffffff",
+    "brandIdl": "#b9c0cc",
+    "brandPlate": "#0c0d10",
+    "border": "#333842",
+    "radius": 4,
+    "displayFont": "Georgia, serif",
+    "bodyFont": "Segoe UI, sans-serif",
+    "scheme": "dark"
+  },
+  "environment": {
+    "status": "final",
+    "sceneId": "skyline-apartment",
+    "description": "Luxury apartment above a night skyline: marble, velvet and silver",
+    "background": "#07080c",
+    "fog": {
+      "color": "#07080c",
+      "near": 9,
+      "far": 26
+    },
+    "floor": "#14161b",
+    "props": []
+  },
+  "lighting": {
+    "exposure": 1.05,
+    "ambient": {
+      "sky": "#5a6478",
+      "ground": "#16181f",
+      "intensity": 1.5
+    },
+    "key": {
+      "color": "#e6ecff",
+      "intensity": 1.3,
+      "position": [
+        3,
+        5,
+        4
+      ]
+    },
+    "rim": {
+      "color": "#a9bbe6",
+      "intensity": 1.8,
+      "position": [
+        -3,
+        3,
+        -3
+      ]
+    }
+  },
+  "materials": {
+    "metalness": 0.6,
+    "roughness": 0.25,
+    "surfaceFinish": "polished stone and silver"
+  },
+  "effects": {
+    "particles": "rain",
+    "count": 90,
+    "color": "#9aa7bf",
+    "speed": 2.2
+  },
+  "notification": {
+    "shape": "sharp",
+    "motion": "slide",
+    "sound": null
+  },
+  "wardrobe": {
+    "feminine": [
+      {
+        "slot": "full",
+        "itemId": "noir-dress",
+        "label": "Elegant black dress"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "noir-shoes",
+        "label": "Black court shoes"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "noir-trousers",
+        "label": "Tailored trousers"
+      },
+      {
+        "slot": "top",
+        "itemId": "noir-blouse",
+        "label": "Sophisticated blouse"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "top",
+        "itemId": "noir-shirt",
+        "label": "Black fitted shirt"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "noir-trousers",
+        "label": "Tailored trousers"
+      },
+      {
+        "slot": "outer",
+        "itemId": "noir-blazer",
+        "label": "Blazer"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "noir-shoes",
+        "label": "Dress shoes"
+      }
+    ]
+  },
+  "accessories": {
+    "feminine": [
+      {
+        "slot": "neck",
+        "itemId": "noir-necklace",
+        "label": "Silver necklace"
+      },
+      {
+        "slot": "ears",
+        "itemId": "noir-earrings",
+        "label": "Silver drop earrings"
+      },
+      {
+        "slot": "wrist",
+        "itemId": "noir-watch",
+        "label": "Slim watch"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "wrist",
+        "itemId": "noir-watch",
+        "label": "Steel watch"
+      }
+    ]
+  }
+}

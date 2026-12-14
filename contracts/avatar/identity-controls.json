@@ -1,0 +1,280 @@
+{
+  "status": "phase-2.1",
+  "range": [
+    -1,
+    1
+  ],
+  "controls": [
+    {
+      "key": "face.width",
+      "region": "face",
+      "label": "Face width"
+    },
+    {
+      "key": "face.length",
+      "region": "face",
+      "label": "Face length"
+    },
+    {
+      "key": "face.round",
+      "region": "face",
+      "label": "Roundness"
+    },
+    {
+      "key": "face.square",
+      "region": "face",
+      "label": "Squareness"
+    },
+    {
+      "key": "face.heart",
+      "region": "face",
+      "label": "Heart to pear"
+    },
+    {
+      "key": "face.diamond",
+      "region": "face",
+      "label": "Diamond"
+    },
+    {
+      "key": "face.fat",
+      "region": "face",
+      "label": "Fullness"
+    },
+    {
+      "key": "face.weight",
+      "region": "face",
+      "label": "Slim to full"
+    },
+    {
+      "key": "face.age",
+      "region": "face",
+      "label": "Mature to youthful"
+    },
+    {
+      "key": "forehead.height",
+      "region": "forehead",
+      "label": "Forehead height"
+    },
+    {
+      "key": "forehead.bulge",
+      "region": "forehead",
+      "label": "Forehead curve"
+    },
+    {
+      "key": "forehead.temple",
+      "region": "forehead",
+      "label": "Temple width"
+    },
+    {
+      "key": "jaw.width",
+      "region": "jaw",
+      "label": "Jaw width"
+    },
+    {
+      "key": "jaw.shape",
+      "region": "jaw",
+      "label": "Jaw drop"
+    },
+    {
+      "key": "chin.height",
+      "region": "chin",
+      "label": "Chin height"
+    },
+    {
+      "key": "chin.width",
+      "region": "chin",
+      "label": "Chin width"
+    },
+    {
+      "key": "chin.prominence",
+      "region": "chin",
+      "label": "Chin prominence"
+    },
+    {
+      "key": "chin.point",
+      "region": "chin",
+      "label": "Pointed chin"
+    },
+    {
+      "key": "cheek.volume",
+      "region": "cheeks",
+      "label": "Cheek fullness"
+    },
+    {
+      "key": "cheek.bones",
+      "region": "cheeks",
+      "label": "Cheekbones"
+    },
+    {
+      "key": "cheek.inner",
+      "region": "cheeks",
+      "label": "Inner cheek"
+    },
+    {
+      "key": "cheek.height",
+      "region": "cheeks",
+      "label": "Cheek height"
+    },
+    {
+      "key": "eye.size",
+      "region": "eyes",
+      "label": "Eye size"
+    },
+    {
+      "key": "eye.openness",
+      "region": "eyes",
+      "label": "Eye openness"
+    },
+    {
+      "key": "eye.innerHeight",
+      "region": "eyes",
+      "label": "Inner lid"
+    },
+    {
+      "key": "eye.outerHeight",
+      "region": "eyes",
+      "label": "Outer lid"
+    },
+    {
+      "key": "eye.tilt",
+      "region": "eyes",
+      "label": "Eye tilt"
+    },
+    {
+      "key": "eye.innerCorner",
+      "region": "eyes",
+      "label": "Inner corner"
+    },
+    {
+      "key": "eye.spacing",
+      "region": "eyes",
+      "label": "Eye spacing"
+    },
+    {
+      "key": "eye.height",
+      "region": "eyes",
+      "label": "Eye position"
+    },
+    {
+      "key": "eye.crease",
+      "region": "eyes",
+      "label": "Eyelid crease"
+    },
+    {
+      "key": "eye.epicanthus",
+      "region": "eyes",
+      "label": "Inner fold"
+    },
+    {
+      "key": "eye.bag",
+      "region": "eyes",
+      "label": "Lower lid"
+    },
+    {
+      "key": "nose.width",
+      "region": "nose",
+      "label": "Nose width"
+    },
+    {
+      "key": "nose.nostrils",
+      "region": "nose",
+      "label": "Nostril width"
+    },
+    {
+      "key": "nose.length",
+      "region": "nose",
+      "label": "Nose length"
+    },
+    {
+      "key": "nose.bridge",
+      "region": "nose",
+      "label": "Bridge width"
+    },
+    {
+      "key": "nose.tipWidth",
+      "region": "nose",
+      "label": "Tip width"
+    },
+    {
+      "key": "nose.projection",
+      "region": "nose",
+      "label": "Nose projection"
+    },
+    {
+      "key": "nose.tip",
+      "region": "nose",
+      "label": "Tip rotation"
+    },
+    {
+      "key": "nose.hump",
+      "region": "nose",
+      "label": "Bridge curve"
+    },
+    {
+      "key": "nose.volume",
+      "region": "nose",
+      "label": "Nose volume"
+    },
+    {
+      "key": "mouth.width",
+      "region": "mouth",
+      "label": "Mouth width"
+    },
+    {
+      "key": "mouth.height",
+      "region": "mouth",
+      "label": "Mouth position"
+    },
+    {
+      "key": "mouth.corners",
+      "region": "mouth",
+      "label": "Mouth corners"
+    },
+    {
+      "key": "lip.upper",
+      "region": "mouth",
+      "label": "Upper lip"
+    },
+    {
+      "key": "lip.lower",
+      "region": "mouth",
+      "label": "Lower lip"
+    },
+    {
+      "key": "lip.bow",
+      "region": "mouth",
+      "label": "Cupid's bow"
+    },
+    {
+      "key": "brow.height",
+      "region": "brows",
+      "label": "Brow position"
+    },
+    {
+      "key": "brow.angle",
+      "region": "brows",
+      "label": "Brow angle"
+    },
+    {
+      "key": "brow.arch",
+      "region": "brows",
+      "label": "Brow arch"
+    },
+    {
+      "key": "brow.thickness",
+      "region": "brows",
+      "label": "Brow thickness"
+    },
+    {
+      "key": "asym.jaw",
+      "region": "asymmetry",
+      "label": "Jaw"
+    },
+    {
+      "key": "asym.eye",
+      "region": "asymmetry",
+      "label": "Eyes"
+    }
+  ],
+  "planned": []
+}

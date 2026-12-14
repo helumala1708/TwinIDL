@@ -1,0 +1,272 @@
+[
+ {
+  "key": "face.width",
+  "r2": 0.999,
+  "peakMm": 11
+ },
+ {
+  "key": "face.length",
+  "r2": 0.999,
+  "peakMm": 12
+ },
+ {
+  "key": "face.round",
+  "r2": 0.999,
+  "peakMm": 7
+ },
+ {
+  "key": "face.square",
+  "r2": 0.997,
+  "peakMm": 7
+ },
+ {
+  "key": "face.heart",
+  "r2": 0.996,
+  "peakMm": 7
+ },
+ {
+  "key": "face.diamond",
+  "r2": 0.993,
+  "peakMm": 6
+ },
+ {
+  "key": "face.fat",
+  "r2": 0.985,
+  "peakMm": 7
+ },
+ {
+  "key": "face.weight",
+  "r2": 0.982,
+  "peakMm": 7
+ },
+ {
+  "key": "face.age",
+  "r2": 0.991,
+  "peakMm": 4
+ },
+ {
+  "key": "forehead.height",
+  "r2": 0.999,
+  "peakMm": 7
+ },
+ {
+  "key": "forehead.bulge",
+  "r2": 1.0,
+  "peakMm": 5
+ },
+ {
+  "key": "forehead.temple",
+  "r2": 0.996,
+  "peakMm": 5
+ },
+ {
+  "key": "jaw.width",
+  "r2": 0.991,
+  "peakMm": 9
+ },
+ {
+  "key": "jaw.shape",
+  "r2": 0.93,
+  "peakMm": 7
+ },
+ {
+  "key": "chin.height",
+  "r2": 0.997,
+  "peakMm": 8
+ },
+ {
+  "key": "chin.width",
+  "r2": 0.997,
+  "peakMm": 6
+ },
+ {
+  "key": "chin.prominence",
+  "r2": 0.998,
+  "peakMm": 7
+ },
+ {
+  "key": "chin.point",
+  "r2": 0.995,
+  "peakMm": 4
+ },
+ {
+  "key": "cheek.volume",
+  "r2": 0.996,
+  "peakMm": 8
+ },
+ {
+  "key": "cheek.bones",
+  "r2": 0.993,
+  "peakMm": 7
+ },
+ {
+  "key": "cheek.inner",
+  "r2": 0.975,
+  "peakMm": 5
+ },
+ {
+  "key": "cheek.height",
+  "r2": 0.994,
+  "peakMm": 5
+ },
+ {
+  "key": "eye.size",
+  "r2": 0.989,
+  "peakMm": 3.8
+ },
+ {
+  "key": "eye.openness",
+  "r2": 0.988,
+  "peakMm": 3
+ },
+ {
+  "key": "eye.innerHeight",
+  "r2": 0.946,
+  "peakMm": 1.8
+ },
+ {
+  "key": "eye.outerHeight",
+  "r2": 0.987,
+  "peakMm": 1.8
+ },
+ {
+  "key": "eye.tilt",
+  "r2": 0.99,
+  "peakMm": 3.4
+ },
+ {
+  "key": "eye.innerCorner",
+  "r2": 0.961,
+  "peakMm": 2.2
+ },
+ {
+  "key": "eye.spacing",
+  "r2": 0.997,
+  "peakMm": 5
+ },
+ {
+  "key": "eye.height",
+  "r2": 0.996,
+  "peakMm": 5
+ },
+ {
+  "key": "eye.crease",
+  "r2": 0.811,
+  "peakMm": 1.8
+ },
+ {
+  "key": "eye.epicanthus",
+  "r2": 0.864,
+  "peakMm": 1.8
+ },
+ {
+  "key": "eye.bag",
+  "r2": 0.812,
+  "peakMm": 1.8
+ },
+ {
+  "key": "nose.width",
+  "r2": 0.984,
+  "peakMm": 5
+ },
+ {
+  "key": "nose.nostrils",
+  "r2": 0.979,
+  "peakMm": 3
+ },
+ {
+  "key": "nose.length",
+  "r2": 0.992,
+  "peakMm": 6
+ },
+ {
+  "key": "nose.bridge",
+  "r2": 0.923,
+  "peakMm": 2.2
+ },
+ {
+  "key": "nose.tipWidth",
+  "r2": 0.717,
+  "peakMm": 2.6
+ },
+ {
+  "key": "nose.projection",
+  "r2": 0.993,
+  "peakMm": 7
+ },
+ {
+  "key": "nose.tip",
+  "r2": 0.979,
+  "peakMm": 4
+ },
+ {
+  "key": "nose.hump",
+  "r2": 0.979,
+  "peakMm": 3
+ },
+ {
+  "key": "nose.volume",
+  "r2": 0.84,
+  "peakMm": 3
+ },
+ {
+  "key": "mouth.width",
+  "r2": 0.997,
+  "peakMm": 6.5
+ },
+ {
+  "key": "mouth.height",
+  "r2": 0.997,
+  "peakMm": 5
+ },
+ {
+  "key": "mouth.corners",
+  "r2": 0.995,
+  "peakMm": 3.2
+ },
+ {
+  "key": "lip.upper",
+  "r2": 0.984,
+  "peakMm": 3
+ },
+ {
+  "key": "lip.lower",
+  "r2": 0.992,
+  "peakMm": 3.4
+ },
+ {
+  "key": "lip.bow",
+  "r2": 0.804,
+  "peakMm": 1.8
+ },
+ {
+  "key": "brow.height",
+  "r2": 0.995,
+  "peakMm": 5.5
+ },
+ {
+  "key": "brow.angle",
+  "r2": 0.99,
+  "peakMm": 4.5
+ },
+ {
+  "key": "brow.arch",
+  "r2": 0.998,
+  "peakMm": 4
+ },
+ {
+  "key": "brow.thickness",
+  "r2": 0.986,
+  "peakMm": 2
+ },
+ {
+  "key": "asym.jaw",
+  "r2": 0.997,
+  "peakMm": 3
+ },
+ {
+  "key": "asym.eye",
+  "r2": 0.999,
+  "peakMm": 2
+ }
+]

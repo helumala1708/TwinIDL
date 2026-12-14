@@ -1,0 +1,67 @@
+import { contextBridge, ipcRenderer } from 'electron';
+import type { Notice } from '../shared/items';
+import type { AppState, Bridge } from '../shared/ipc';
+
+const bridge: Bridge = {
+  analysePhoto: (bytes, base) => ipcRenderer.invoke('photo:analyse', bytes, base),
+  matchOutfit: () => ipcRenderer.invoke('outfit:match'),
+  onAvatar: (cb) => { const h = (_e: unknown, r: any) => cb(r); ipcRenderer.on('avatar', h); return () => { ipcRenderer.removeListener('avatar', h); }; },
+  loadPrefs: (k) => ipcRenderer.invoke('prefs:load', k),
+  savePrefs: (k, v) => ipcRenderer.invoke('prefs:save', k, v),
+  loadAvatar: () => ipcRenderer.invoke('avatar:load'),
+  saveAvatar: (r) => ipcRenderer.invoke('avatar:save', r),
+  deleteAvatar: () => ipcRenderer.invoke('avatar:delete'),
+  register: (b) => ipcRenderer.invoke('auth:register', b),
+  login: (b) => ipcRenderer.invoke('auth:login', b),
+  logout: () => ipcRenderer.invoke('auth:logout'),
+  changePassword: (b) => ipcRenderer.invoke('auth:password', b),
+  deleteAccount: (b) => ipcRenderer.invoke('auth:delete', b),
+  saveProfile: (p) => ipcRenderer.invoke('profile:save', p),
+  exportData: () => ipcRenderer.invoke('data:export'),
+  api: (m, p, b) => ipcRenderer.invoke('api', m, p, b),
+  recognise: (b) => ipcRenderer.invoke('speech:recognise', b),
+  connectAccount: (k) => ipcRenderer.invoke('connect', k),
+  listVoices: () => ipcRenderer.invoke('voice:list'),
+  sayVoice: (t, id, r, tail, low, emo) => ipcRenderer.invoke('voice:say', t, id, r, tail, low, emo),
+  cancelVoice: () => ipcRenderer.send('voice:cancel'),
+  warmVoice: (id, r) => ipcRenderer.invoke('voice:warm', id, r),
+  speechReady: () => ipcRenderer.invoke('speech:ready'),
+  speechStart: () => ipcRenderer.send('speech:start'),
+  speechFeed: (b) => ipcRenderer.send('speech:feed', b),
+  speechCancel: () => ipcRenderer.send('speech:cancel'),
+  speechEnd: () => ipcRenderer.invoke('speech:end'),
+  chat: async (t, part) => { const id = ++asked, h = (_e: unknown, n: number, p: any) => { if (n === id) part(p); }; ipcRenderer.on('chat:part', h); try { return await ipcRenderer.invoke('chat:ask', id, t); } finally { ipcRenderer.removeListener('chat:part', h); } },
+  setCamera: (on, preview) => ipcRenderer.invoke('camera:set', on, preview),
+  onFrame: (cb) => { const h = (_e: unknown, f: unknown) => cb(f); ipcRenderer.on('frame', h); return () => { ipcRenderer.removeListener('frame', h); }; },
+  startDemo: () => ipcRenderer.invoke('demo:start'),
+  endDemo: () => ipcRenderer.invoke('demo:end'),
+  look: () => ipcRenderer.invoke('camera:look'),
+  onCamera: (cb) => { const h = (_e: unknown, x: { event: string }) => cb(x.event); ipcRenderer.on('camera', h); return () => { ipcRenderer.removeListener('camera', h); }; },
+  companionNotices: () => ipcRenderer.invoke('companion:notices'),
+  notices: () => ipcRenderer.invoke('notices'),
+  noticeDone: (id) => ipcRenderer.invoke('notice:done', id),
+  companionPlace: (f) => ipcRenderer.invoke('companion:place', f),
+  brainRespond: (id, a) => ipcRenderer.invoke('brain:respond', id, a),
+  sceneReady: () => ipcRenderer.send('scene:ready'),
+  stageVisible: (on) => ipcRenderer.send('scene:visible', on),
+  sceneState: (s) => ipcRenderer.send('scene:state', s),
+  hitRects: (r) => ipcRenderer.send('scene:rects', r),
+  roomReady: (on) => ipcRenderer.send('room:ready', on),
+  onCommand: (cb) => { const h = (_e: unknown, c: any) => cb(c); ipcRenderer.on('command', h); return () => { ipcRenderer.removeListener('command', h); }; },
+  onMind: (cb) => { const h = (_e: unknown, m: any) => cb(m); ipcRenderer.on('mind', h); return () => { ipcRenderer.removeListener('mind', h); }; },
+  onCursor: (cb) => { const h = (_e: unknown, p: any) => cb(p); ipcRenderer.on('cursor', h); return () => { ipcRenderer.removeListener('cursor', h); }; },
+  openLink: (u) => ipcRenderer.invoke('link:open', u),
+  onNotice: (cb) => { const h = (_e: unknown, n: Notice[]) => cb(n); ipcRenderer.on('notices', h); return () => { ipcRenderer.removeListener('notices', h); }; },
+  onChanged: (cb) => { const h = () => cb(); ipcRenderer.on('changed', h); return () => { ipcRenderer.removeListener('changed', h); }; },
+  getState: () => ipcRenderer.invoke('state:get'),
+  setTheme: (id) => ipcRenderer.invoke('theme:set', id),
+  setCompanionVisible: (on) => ipcRenderer.invoke('companion:set', on),
+  openApp: () => ipcRenderer.invoke('app:open'),
+  onState: (cb) => {
+    const h = (_e: unknown, s: AppState) => cb(s);
+    ipcRenderer.on('state', h);
+    return () => { ipcRenderer.removeListener('state', h); };
+  },
+};
+let asked = 0;
+contextBridge.exposeInMainWorld('kannamma', bridge);

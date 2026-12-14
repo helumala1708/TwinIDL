@@ -1,0 +1,257 @@
+{
+  "source": {
+    "asset": "kannamma_head_v73_hair5_candidate.glb",
+    "sha256": "907538f125f114afcf84f9c8ed8c1fcc6e242b564eca27b1488ef2a6f0d20a11",
+    "verified": "2026-11-28",
+    "method": "GLB parsed; target deltas measured on K_Body"
+  },
+  "controls": [
+    {
+      "name": "X_BlinkLeft",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_BlinkRight",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_BrowUpL",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_BrowDownL",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_BrowUpR",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_BrowDownR",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_JawOpen",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_SmileGentle",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_CheekRaiseL",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_CheekRaiseR",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LipPress",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_V_MBP",
+      "mesh": "K_Body",
+      "role": "alias",
+      "aliasOf": "X_LipPress",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_MouthClose",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_SmileLeft",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_SmileRight",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LipPucker",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LipFunnel",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_MouthWide",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_UpperLipRaise",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LowerLipDepress",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LowerLipTuck",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_SquintLeft",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_EyeWideLeft",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_SquintRight",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_EyeWideRight",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_BrowInnerUp",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_BrowOuterUpLeft",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_BrowDownLeft",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_BrowOuterUpRight",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_BrowDownRight",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LidSmileLeft",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_LidSmileRight",
+      "mesh": "K_Body",
+      "role": "expression",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_BlinkLeftMid",
+      "mesh": "K_Body",
+      "role": "corrective",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_BlinkRightMid",
+      "mesh": "K_Body",
+      "role": "corrective",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_LipOptA",
+      "mesh": "K_Body",
+      "role": "static-shape",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LipOptB",
+      "mesh": "K_Body",
+      "role": "static-shape",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LipOptC",
+      "mesh": "K_Body",
+      "role": "static-shape",
+      "drivenByApprovedRuntime": false
+    },
+    {
+      "name": "X_LookLeft",
+      "mesh": "K_Eyes",
+      "role": "gaze",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_LookRight",
+      "mesh": "K_Eyes",
+      "role": "gaze",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_LookUp",
+      "mesh": "K_Eyes",
+      "role": "gaze",
+      "drivenByApprovedRuntime": true
+    },
+    {
+      "name": "X_LookDown",
+      "mesh": "K_Eyes",
+      "role": "gaze",
+      "drivenByApprovedRuntime": true
+    }
+  ]
+}

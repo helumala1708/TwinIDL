@@ -1,0 +1,789 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kannamma/avatar-parameters",
+  "title": "AvatarParameters",
+  "description": "Who the avatar IS. Contains no expression, pose, outfit or theme state.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "avatarId",
+    "base",
+    "identity",
+    "appearance",
+    "body",
+    "stylization"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "avatarId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "assetVersion"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "feminine",
+            "masculine"
+          ]
+        },
+        "assetVersion": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "values",
+        "userOffsets",
+        "provenance"
+      ],
+      "properties": {
+        "values": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "face.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.length": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.round": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.square": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.heart": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.diamond": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.fat": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.weight": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.age": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "forehead.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "forehead.bulge": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "forehead.temple": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "jaw.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "jaw.shape": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "chin.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "chin.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "chin.prominence": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "chin.point": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "cheek.volume": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "cheek.bones": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "cheek.inner": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "cheek.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.size": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.openness": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.innerHeight": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.outerHeight": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.tilt": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.innerCorner": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.spacing": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.crease": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.epicanthus": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.bag": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.nostrils": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.length": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.bridge": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.tipWidth": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.projection": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.tip": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.hump": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.volume": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "mouth.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "mouth.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "mouth.corners": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "lip.upper": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "lip.lower": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "lip.bow": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "brow.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "brow.angle": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "brow.arch": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "brow.thickness": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "asym.jaw": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "asym.eye": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            }
+          }
+        },
+        "userOffsets": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "face.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.length": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.round": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.square": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.heart": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.diamond": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.fat": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.weight": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "face.age": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "forehead.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "forehead.bulge": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "forehead.temple": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "jaw.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "jaw.shape": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "chin.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "chin.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "chin.prominence": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "chin.point": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "cheek.volume": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "cheek.bones": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "cheek.inner": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "cheek.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.size": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.openness": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.innerHeight": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.outerHeight": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.tilt": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.innerCorner": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.spacing": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.crease": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.epicanthus": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "eye.bag": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.nostrils": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.length": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.bridge": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.tipWidth": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.projection": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.tip": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.hump": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "nose.volume": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "mouth.width": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "mouth.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "mouth.corners": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "lip.upper": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "lip.lower": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "lip.bow": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "brow.height": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "brow.angle": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "brow.arch": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "brow.thickness": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "asym.jaw": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "asym.eye": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "method",
+            "pipelineVersion",
+            "photoCount",
+            "fitResidual"
+          ],
+          "properties": {
+            "method": {
+              "enum": [
+                "photo-fit",
+                "manual",
+                "base-default"
+              ]
+            },
+            "pipelineVersion": {
+              "type": "string",
+              "minLength": 1
+            },
+            "photoCount": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "fitResidual": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "appearance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "skin",
+        "eyes",
+        "brows",
+        "hair"
+      ],
+      "properties": {
+        "skin": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tone",
+            "undertone"
+          ],
+          "properties": {
+            "tone": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "undertone": {
+              "enum": [
+                "cool",
+                "neutral",
+                "warm"
+              ]
+            }
+          }
+        },
+        "eyes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "irisColor"
+          ],
+          "properties": {
+            "irisColor": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            }
+          }
+        },
+        "brows": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "color",
+            "styleId"
+          ],
+          "properties": {
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "styleId": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "hair": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "styleId",
+            "color",
+            "highlight"
+          ],
+          "properties": {
+            "styleId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "color": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "highlight": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "body": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "height",
+        "build",
+        "shoulders",
+        "waist",
+        "hips"
+      ],
+      "properties": {
+        "height": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "build": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "shoulders": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "waist": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "hips": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "stylization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "strength"
+      ],
+      "properties": {
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

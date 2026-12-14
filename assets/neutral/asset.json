@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "base": "feminine",
+ "model": "neutral_base.glb",
+ "features": {
+  "hair": "procedural",
+  "hairPhysics": true,
+  "handSkirtGuard": true,
+  "gazeFade": true
+ },
+ "meshes": {
+  "head": "K_Body",
+  "eyes": "K_Eyes",
+  "brows": "K_Brows",
+  "skirts": [
+   "K_Skirt"
+  ],
+  "torso": [
+   "K_Cardigan",
+   "K_Top",
+   "K_Body"
+  ]
+ },
+ "irises": [
+  {
+   "u": 0.7065,
+   "v": 0.2922,
+   "r": 0.1506
+  },
+  {
+   "u": 0.2901,
+   "v": 0.6997,
+   "r": 0.1513
+  },
+  {
+   "u": 0.9341,
+   "v": 0.9336,
+   "r": 0.0632
+  }
+ ]
+}

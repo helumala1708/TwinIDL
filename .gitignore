@@ -1,0 +1,50 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+# user data, photographs and avatars never enter the repository
+data/
+uploads/
+*.db
+*.db-*
+*.sqlite*
+*.jpg
+*.jpeg
+*.heic
+desktop/smoke-output/
+
+# large third-party-derived binaries: verified by assets/master/SHA256SUMS, not committed
+assets/**/*.blend
+assets/**/*.glb
+assets/identity/*.npz
+/models/
+*.task
+phase2-output/
+
+# authorized test photographs and anything derived from them
+test_photos/
+checkpoints/
+dist-qa/
+assets/neutral/*.npz
+assets/masculine/*.npz
+config/
+release/
+dist-release/
+!desktop/src/renderer/previews/*.jpg
+!desktop/src/renderer/thumbs/*.jpg
+!desktop/src/renderer/looks/*.jpg
+voice-samples/
+references/
+
+# class final project: kept out of every commit (user decision 2026-12-14)
+presentation/
+sessions/
+# images of unknown origin (a reference board, and a grid that includes it): not cleared to share
+assets/Cinematic Male Character Reference Board.png
+docs/evidence/photo_before_after.png
+# reads a local Claude Code log by path: kept out of every repository
+tools/from_log.py

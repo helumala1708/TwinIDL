@@ -1,0 +1,281 @@
+{
+ "rebel": [
+  {
+   "id": "rebel-1",
+   "name": "Leather and cargo",
+   "outfit": {
+    "outer": "rebel-jacket",
+    "top": "rebel-top",
+    "bottom": "rebel-cargo",
+    "footwear": "rebel-boots",
+    "neck": "rebel-chain",
+    "wrist": "rebel-cuff"
+   }
+  },
+  {
+   "id": "rebel-2",
+   "name": "Graphic and shorts",
+   "outfit": {
+    "top": "rebel-graphic",
+    "bottom": "rebel-shorts",
+    "footwear": "rebel-combat",
+    "wrist": "rebel-cuff"
+   }
+  },
+  {
+   "id": "rebel-3",
+   "name": "Crop and wide leg",
+   "outfit": {
+    "top": "rebel-crop",
+    "bottom": "rebel-wide",
+    "footwear": "rebel-hightops",
+    "neck": "rebel-chain"
+   }
+  },
+  {
+   "id": "rebel-4",
+   "name": "Denim and dark skirt",
+   "outfit": {
+    "outer": "rebel-denim",
+    "top": "rebel-top",
+    "bottom": "rebel-mini",
+    "legwear": "rebel-tights",
+    "footwear": "rebel-ankle"
+   }
+  },
+  {
+   "id": "rebel-5",
+   "name": "Crimson street",
+   "outfit": {
+    "top": "rebel-street",
+    "bottom": "rebel-slim",
+    "footwear": "rebel-hightops"
+   }
+  }
+ ],
+ "noir": [
+  {
+   "id": "noir-1",
+   "name": "Black dress",
+   "outfit": {
+    "full": "noir-dress",
+    "footwear": "noir-shoes",
+    "neck": "noir-necklace",
+    "ears": "noir-earrings",
+    "wrist": "noir-watch"
+   }
+  },
+  {
+   "id": "noir-2",
+   "name": "Satin and tailoring",
+   "outfit": {
+    "top": "noir-blouse",
+    "bottom": "noir-trousers",
+    "footwear": "noir-shoes",
+    "ears": "noir-earrings"
+   }
+  },
+  {
+   "id": "noir-3",
+   "name": "Blazer and fitted skirt",
+   "outfit": {
+    "outer": "noir-blazer",
+    "top": "noir-shell",
+    "bottom": "noir-pencil",
+    "footwear": "noir-shoes",
+    "wrist": "noir-watch"
+   }
+  },
+  {
+   "id": "noir-4",
+   "name": "Monochrome evening",
+   "outfit": {
+    "top": "noir-evening",
+    "bottom": "noir-maxi",
+    "footwear": "noir-shoes",
+    "neck": "noir-necklace",
+    "ears": "noir-earrings"
+   }
+  },
+  {
+   "id": "noir-5",
+   "name": "High neck, wide leg",
+   "outfit": {
+    "top": "noir-highneck",
+    "bottom": "noir-wide",
+    "footwear": "noir-shoes",
+    "wrist": "noir-watch"
+   }
+  }
+ ],
+ "muse": [
+  {
+   "id": "muse-1",
+   "name": "Cardigan and pleats",
+   "outfit": {
+    "outer": "muse-cardigan",
+    "top": "muse-blouse",
+    "bottom": "muse-skirt",
+    "footwear": "muse-loafers",
+    "neck": "muse-pearls",
+    "wrist": "muse-watch"
+   }
+  },
+  {
+   "id": "muse-2",
+   "name": "Linen and tailoring",
+   "outfit": {
+    "top": "muse-linen",
+    "bottom": "muse-trousers",
+    "footwear": "muse-loafers",
+    "wrist": "muse-watch"
+   }
+  },
+  {
+   "id": "muse-3",
+   "name": "Sweater and long skirt",
+   "outfit": {
+    "top": "muse-sweater",
+    "bottom": "muse-long",
+    "footwear": "muse-loafers"
+   }
+  },
+  {
+   "id": "muse-4",
+   "name": "Vintage and wide leg",
+   "outfit": {
+    "top": "muse-vintage",
+    "bottom": "muse-wide",
+    "footwear": "muse-loafers",
+    "wrist": "muse-watch"
+   }
+  },
+  {
+   "id": "muse-5",
+   "name": "In the studio",
+   "outfit": {
+    "outer": "muse-smock",
+    "top": "muse-studio",
+    "bottom": "muse-crop",
+    "footwear": "muse-canvas"
+   }
+  }
+ ],
+ "bloom": [
+  {
+   "id": "bloom-1",
+   "name": "The original",
+   "outfit": {
+    "outer": "classic-cardigan",
+    "top": "classic-top",
+    "bottom": "classic-skirt",
+    "legwear": "classic-tights",
+    "footwear": "classic-loafers",
+    "neck": "classic-necklace",
+    "wrist": "classic-bangles",
+    "ears": "classic-studs"
+   }
+  },
+  {
+   "id": "bloom-2",
+   "name": "Sage cardigan and skirt",
+   "outfit": {
+    "outer": "bloom-sage",
+    "top": "bloom-cami",
+    "bottom": "bloom-sage-skirt",
+    "footwear": "bloom-loafers"
+   }
+  },
+  {
+   "id": "bloom-3",
+   "name": "Cream knit, pastel trousers",
+   "outfit": {
+    "top": "bloom-knit",
+    "bottom": "bloom-trousers",
+    "footwear": "bloom-canvas"
+   }
+  },
+  {
+   "id": "bloom-4",
+   "name": "Floral dress",
+   "outfit": {
+    "full": "bloom-dress",
+    "footwear": "bloom-loafers"
+   }
+  },
+  {
+   "id": "bloom-5",
+   "name": "Lavender everyday",
+   "outfit": {
+    "top": "bloom-easy",
+    "bottom": "bloom-culottes",
+    "footwear": "bloom-canvas"
+   }
+  }
+ ],
+ "dream": [
+  {
+   "id": "dream-1",
+   "name": "Pastel dress and bolero",
+   "outfit": {
+    "full": "dream-dress",
+    "outer": "dream-knit",
+    "footwear": "dream-flats",
+    "neck": "dream-pearls",
+    "ears": "dream-earrings",
+    "wrist": "dream-bracelet"
+   }
+  },
+  {
+   "id": "dream-2",
+   "name": "Ivory dress",
+   "outfit": {
+    "full": "dream-ivory",
+    "footwear": "dream-flats",
+    "neck": "dream-pearls",
+    "ears": "dream-earrings"
+   }
+  },
+  {
+   "id": "dream-3",
+   "name": "Blush and flowing skirt",
+   "outfit": {
+    "outer": "dream-cardigan",
+    "top": "dream-cami",
+    "bottom": "dream-flow",
+    "footwear": "dream-flats",
+    "wrist": "dream-bracelet"
+   }
+  },
+  {
+   "id": "dream-4",
+   "name": "Soft pastel knit",
+   "outfit": {
+    "top": "dream-sweater",
+    "bottom": "dream-knit-skirt",
+    "footwear": "dream-flats",
+    "ears": "dream-earrings"
+   }
+  },
+  {
+   "id": "dream-5",
+   "name": "Blouse and relaxed trousers",
+   "outfit": {
+    "top": "dream-blouse",
+    "bottom": "dream-trousers",
+    "footwear": "dream-flats",
+    "neck": "dream-pearls"
+   }
+  },
+  {
+   "id": "dream-6",
+   "name": "Elegant lounge",
+   "outfit": {
+    "outer": "dream-robe",
+    "top": "dream-cami",
+    "bottom": "dream-lounge",
+    "footwear": "dream-flats"
+   }
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "muse",
+  "label": "Muse",
+  "tagline": "Sunlight, linen, old money.",
+  "fierceness": 3,
+  "ui": {
+    "background": "#f1eadf",
+    "surface": "#fbf7f0",
+    "surfaceAlt": "#e6dac8",
+    "text": "#33291f",
+    "textMuted": "#665641",
+    "accent": "#85592f",
+    "onAccent": "#ffffff",
+    "brandTwin": "#f7ecd8",
+    "brandIdl": "#c98f55",
+    "brandPlate": "#33291f",
+    "border": "#d2c2ab",
+    "radius": 8,
+    "displayFont": "Georgia, serif",
+    "bodyFont": "Segoe UI, sans-serif",
+    "scheme": "light"
+  },
+  "environment": {
+    "status": "final",
+    "sceneId": "creative-studio",
+    "description": "Creative studio: bookcase, easel, artwork, wood and natural sunlight",
+    "background": "#e9dcc6",
+    "fog": {
+      "color": "#e9dcc6",
+      "near": 9,
+      "far": 26
+    },
+    "floor": "#b99a74",
+    "props": []
+  },
+  "lighting": {
+    "exposure": 1.0,
+    "ambient": {
+      "sky": "#fff3dc",
+      "ground": "#a5835a",
+      "intensity": 0.95
+    },
+    "key": {
+      "color": "#ffe9c4",
+      "intensity": 1.25,
+      "position": [
+        -3,
+        5,
+        1.5
+      ]
+    },
+    "rim": {
+      "color": "#ffdca0",
+      "intensity": 0.7,
+      "position": [
+        3,
+        3,
+        -3
+      ]
+    }
+  },
+  "materials": {
+    "metalness": 0.05,
+    "roughness": 0.8,
+    "surfaceFinish": "linen, oak and clay"
+  },
+  "effects": {
+    "particles": "dust",
+    "count": 40,
+    "color": "#fff3d6",
+    "speed": 0.12
+  },
+  "notification": {
+    "shape": "soft",
+    "motion": "fade",
+    "sound": null
+  },
+  "wardrobe": {
+    "feminine": [
+      {
+        "slot": "outer",
+        "itemId": "muse-cardigan",
+        "label": "Neutral cardigan"
+      },
+      {
+        "slot": "top",
+        "itemId": "muse-blouse",
+        "label": "Cream blouse"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "muse-skirt",
+        "label": "Pleated skirt"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "muse-loafers",
+        "label": "Loafers"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "muse-trousers",
+        "label": "Tailored trousers"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "outer",
+        "itemId": "muse-knit",
+        "label": "Neutral knitwear"
+      },
+      {
+        "slot": "top",
+        "itemId": "muse-shirt",
+        "label": "Linen shirt"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "muse-trousers",
+        "label": "Tailored trousers"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "muse-loafers",
+        "label": "Loafers"
+      }
+    ]
+  },
+  "accessories": {
+    "feminine": [
+      {
+        "slot": "neck",
+        "itemId": "muse-pearls",
+        "label": "Pearl necklace"
+      },
+      {
+        "slot": "wrist",
+        "itemId": "muse-watch",
+        "label": "Leather strap watch"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "wrist",
+        "itemId": "muse-watch",
+        "label": "Leather strap watch"
+      }
+    ]
+  }
+}

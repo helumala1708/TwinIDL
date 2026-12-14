@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kannamma/user-profile",
+  "title": "UserProfile",
+  "description": "Contains no password, token, photograph or provider credential.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "userId",
+    "displayName",
+    "locale",
+    "timeZone",
+    "companion",
+    "themeId",
+    "interruption",
+    "privacy"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "userId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "displayName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "locale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timeZone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "companion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "voice",
+        "personality",
+        "activeAvatarId"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "voice": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "engine",
+            "voiceId",
+            "rate",
+            "pitch"
+          ],
+          "properties": {
+            "engine": {
+              "enum": [
+                "system"
+              ]
+            },
+            "voiceId": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "rate": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 1.5
+            },
+            "pitch": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 1.5
+            }
+          }
+        },
+        "personality": {
+          "enum": [
+            "calm",
+            "cute",
+            "energetic",
+            "strict",
+            "motivating"
+          ]
+        },
+        "activeAvatarId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "themeId": {
+      "enum": [
+        "rebel",
+        "noir",
+        "muse",
+        "bloom",
+        "dream"
+      ]
+    },
+    "interruption": {
+      "$ref": "interruption-preferences"
+    },
+    "privacy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cameraEnabled",
+        "microphoneEnabled",
+        "keepSourcePhoto",
+        "foregroundAppAwareness"
+      ],
+      "properties": {
+        "cameraEnabled": {
+          "type": "boolean",
+          "default": false
+        },
+        "microphoneEnabled": {
+          "type": "boolean",
+          "default": false
+        },
+        "keepSourcePhoto": {
+          "type": "boolean",
+          "default": false
+        },
+        "foregroundAppAwareness": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  }
+}

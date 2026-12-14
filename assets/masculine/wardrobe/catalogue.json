@@ -1,0 +1,1166 @@
+[
+ {
+  "id": "basic-tee",
+  "slot": "top",
+  "label": "Crew T-shirt",
+  "base": "masculine",
+  "triangles": 4237,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#e8e4dd"
+   }
+  ],
+  "themes": [
+   "rebel",
+   "noir",
+   "muse",
+   "bloom",
+   "dream"
+  ]
+ },
+ {
+  "id": "basic-jeans",
+  "slot": "bottom",
+  "label": "Straight jeans",
+  "base": "masculine",
+  "triangles": 3201,
+  "colors": [
+   {
+    "name": "Denim",
+    "color": "#2f3d55"
+   }
+  ],
+  "themes": [
+   "rebel",
+   "noir",
+   "muse",
+   "bloom",
+   "dream"
+  ]
+ },
+ {
+  "id": "basic-sneakers",
+  "slot": "footwear",
+  "label": "Sneakers",
+  "base": "masculine",
+  "triangles": 5328,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#f2f0ec"
+   },
+   {
+    "name": "Sole",
+    "color": "#d9d5cc"
+   }
+  ],
+  "themes": [
+   "rebel",
+   "noir",
+   "muse",
+   "bloom",
+   "dream"
+  ],
+  "lift": 0.013
+ },
+ {
+  "id": "rebel-jacket",
+  "slot": "outer",
+  "label": "Leather jacket",
+  "base": "masculine",
+  "triangles": 6676,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#1b1719"
+   },
+   {
+    "name": "Leather",
+    "color": "#241d20"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-tee",
+  "slot": "top",
+  "label": "Dark T-shirt",
+  "base": "masculine",
+  "triangles": 4213,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#251518"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-cargo",
+  "slot": "bottom",
+  "label": "Cargo trousers",
+  "base": "masculine",
+  "triangles": 3522,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#262421"
+   },
+   {
+    "name": "Leather",
+    "color": "#151213"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-boots",
+  "slot": "footwear",
+  "label": "Boots",
+  "base": "masculine",
+  "triangles": 5576,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#171315"
+   },
+   {
+    "name": "Sole",
+    "color": "#0f0d0e"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ],
+  "lift": 0.024
+ },
+ {
+  "id": "rebel-chain",
+  "slot": "neck",
+  "label": "Dog tag chain",
+  "base": "masculine",
+  "triangles": 1248,
+  "colors": [
+   {
+    "name": "Metal",
+    "color": "#a9adb5"
+   },
+   {
+    "name": "Metal",
+    "color": "#bfc3cb"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-cuff",
+  "slot": "wrist",
+  "label": "Leather cuff",
+  "base": "masculine",
+  "triangles": 346,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#1a1516"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "noir-shirt",
+  "slot": "top",
+  "label": "Black fitted shirt",
+  "base": "masculine",
+  "triangles": 5405,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#121317"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-trousers",
+  "slot": "bottom",
+  "label": "Tailored trousers",
+  "base": "masculine",
+  "triangles": 3201,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#1d2027"
+   },
+   {
+    "name": "Belt",
+    "color": "#0e0f12"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-blazer",
+  "slot": "outer",
+  "label": "Blazer",
+  "base": "masculine",
+  "triangles": 7054,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#20242c"
+   },
+   {
+    "name": "Lapel",
+    "color": "#171a20"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-shoes",
+  "slot": "footwear",
+  "label": "Dress shoes",
+  "base": "masculine",
+  "triangles": 5232,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#101114"
+   },
+   {
+    "name": "Sole",
+    "color": "#17181c"
+   }
+  ],
+  "themes": [
+   "noir"
+  ],
+  "lift": 0.015
+ },
+ {
+  "id": "noir-watch",
+  "slot": "wrist",
+  "label": "Steel watch",
+  "base": "masculine",
+  "triangles": 462,
+  "colors": [
+   {
+    "name": "Metal",
+    "color": "#c9ced8"
+   },
+   {
+    "name": "Dial",
+    "color": "#14161b"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "muse-knit",
+  "slot": "outer",
+  "label": "Neutral knitwear",
+  "base": "masculine",
+  "triangles": 6375,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#b49b78"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-shirt",
+  "slot": "top",
+  "label": "Linen shirt",
+  "base": "masculine",
+  "triangles": 5287,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#efe6d4"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-trousers",
+  "slot": "bottom",
+  "label": "Tailored trousers",
+  "base": "masculine",
+  "triangles": 3201,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8d7553"
+   },
+   {
+    "name": "Belt",
+    "color": "#5b3a24"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-loafers",
+  "slot": "footwear",
+  "label": "Loafers",
+  "base": "masculine",
+  "triangles": 5194,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#6b432a"
+   },
+   {
+    "name": "Sole",
+    "color": "#3b2718"
+   }
+  ],
+  "themes": [
+   "muse"
+  ],
+  "lift": 0.014
+ },
+ {
+  "id": "muse-watch",
+  "slot": "wrist",
+  "label": "Leather strap watch",
+  "base": "masculine",
+  "triangles": 462,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#6b432a"
+   },
+   {
+    "name": "Metal",
+    "color": "#c9a15e"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "bloom-cardigan",
+  "slot": "outer",
+  "label": "Pastel cardigan",
+  "base": "masculine",
+  "triangles": 5345,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#b9a5d4"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-shirt",
+  "slot": "top",
+  "label": "Relaxed shirt",
+  "base": "masculine",
+  "triangles": 4233,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f4eee2"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-trousers",
+  "slot": "bottom",
+  "label": "Casual trousers",
+  "base": "masculine",
+  "triangles": 3201,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8c9a7e"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-sneakers",
+  "slot": "footwear",
+  "label": "Canvas sneakers",
+  "base": "masculine",
+  "triangles": 5340,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#efe6f4"
+   },
+   {
+    "name": "Sole",
+    "color": "#faf6ee"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ],
+  "lift": 0.015
+ },
+ {
+  "id": "bloom-bracelet",
+  "slot": "wrist",
+  "label": "Woven bracelet",
+  "base": "masculine",
+  "triangles": 280,
+  "colors": [
+   {
+    "name": "Cord",
+    "color": "#8a70aa"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "dream-sweater",
+  "slot": "outer",
+  "label": "Cream sweater",
+  "base": "masculine",
+  "triangles": 5405,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#f7ecdc"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-shirt",
+  "slot": "top",
+  "label": "Soft pastel shirt",
+  "base": "masculine",
+  "triangles": 5325,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#cfdcee"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-trousers",
+  "slot": "bottom",
+  "label": "Relaxed trousers",
+  "base": "masculine",
+  "triangles": 3201,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#efe3d6"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-shoes",
+  "slot": "footwear",
+  "label": "Comfortable shoes",
+  "base": "masculine",
+  "triangles": 5194,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#e3d3c2"
+   },
+   {
+    "name": "Sole",
+    "color": "#f6efe6"
+   }
+  ],
+  "themes": [
+   "dream"
+  ],
+  "lift": 0.014
+ },
+ {
+  "id": "dream-chain",
+  "slot": "neck",
+  "label": "Fine chain",
+  "base": "masculine",
+  "triangles": 1080,
+  "colors": [
+   {
+    "name": "Metal",
+    "color": "#e0bd86"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "rebel-graphic",
+  "slot": "top",
+  "label": "Oversized graphic tee",
+  "base": "masculine",
+  "triangles": 5650,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#1c1a1b"
+   },
+   {
+    "name": "Print",
+    "color": "#a3122c"
+   },
+   {
+    "name": "Print 2",
+    "color": "#d9d4d0"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-jeans",
+  "slot": "bottom",
+  "label": "Worn jeans",
+  "base": "masculine",
+  "triangles": 3653,
+  "colors": [
+   {
+    "name": "Denim",
+    "color": "#22252c"
+   },
+   {
+    "name": "Worn",
+    "color": "#8f939c"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-hoodie",
+  "slot": "top",
+  "label": "Dark hoodie",
+  "base": "masculine",
+  "triangles": 6971,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#252225"
+   },
+   {
+    "name": "Pocket",
+    "color": "#1d1b1d"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-joggers",
+  "slot": "bottom",
+  "label": "Joggers",
+  "base": "masculine",
+  "triangles": 3832,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#1d1b1d"
+   },
+   {
+    "name": "Cuff",
+    "color": "#141214"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-hightops",
+  "slot": "footwear",
+  "label": "High-top sneakers",
+  "base": "masculine",
+  "triangles": 5462,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#191718"
+   },
+   {
+    "name": "Sole",
+    "color": "#e6e2de"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ],
+  "lift": 0.017
+ },
+ {
+  "id": "rebel-denim",
+  "slot": "outer",
+  "label": "Denim jacket",
+  "base": "masculine",
+  "triangles": 6254,
+  "colors": [
+   {
+    "name": "Denim",
+    "color": "#39465a"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-black",
+  "slot": "bottom",
+  "label": "Black trousers",
+  "base": "masculine",
+  "triangles": 3201,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#161516"
+   },
+   {
+    "name": "Leather",
+    "color": "#0e0c0d"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-bomber",
+  "slot": "outer",
+  "label": "Crimson bomber",
+  "base": "masculine",
+  "triangles": 7076,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8f1228"
+   },
+   {
+    "name": "Rib",
+    "color": "#1a1718"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "noir-turtleneck",
+  "slot": "top",
+  "label": "Charcoal turtleneck",
+  "base": "masculine",
+  "triangles": 5613,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#3a3d44"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-formal",
+  "slot": "bottom",
+  "label": "Formal trousers",
+  "base": "masculine",
+  "triangles": 3275,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#2a2d34"
+   },
+   {
+    "name": "Belt",
+    "color": "#0e0f12"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-polo",
+  "slot": "top",
+  "label": "Black polo",
+  "base": "masculine",
+  "triangles": 5287,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#141519"
+   },
+   {
+    "name": "Collar",
+    "color": "#0f1013"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-dinner",
+  "slot": "outer",
+  "label": "Dinner jacket",
+  "base": "masculine",
+  "triangles": 6976,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#0f1014"
+   },
+   {
+    "name": "Lapel",
+    "color": "#1b1d23"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-dress-shirt",
+  "slot": "top",
+  "label": "White dress shirt",
+  "base": "masculine",
+  "triangles": 7007,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#eef0f3"
+   },
+   {
+    "name": "Collar",
+    "color": "#e3e6ea"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "muse-sweater",
+  "slot": "top",
+  "label": "Knit sweater",
+  "base": "masculine",
+  "triangles": 5491,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#c8b08a"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-linen",
+  "slot": "top",
+  "label": "Linen shirt with collar",
+  "base": "masculine",
+  "triangles": 6684,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f2ead9"
+   },
+   {
+    "name": "Collar",
+    "color": "#e5d9c1"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-relaxed",
+  "slot": "bottom",
+  "label": "Relaxed pants",
+  "base": "masculine",
+  "triangles": 3133,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#b7a27c"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-jacket",
+  "slot": "outer",
+  "label": "Earth-tone jacket",
+  "base": "masculine",
+  "triangles": 6514,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#6f5b3c"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-band",
+  "slot": "top",
+  "label": "Studio shirt",
+  "base": "masculine",
+  "triangles": 6555,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8b9aa3"
+   },
+   {
+    "name": "Band",
+    "color": "#7b8a93"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-chinos",
+  "slot": "bottom",
+  "label": "Chinos",
+  "base": "masculine",
+  "triangles": 3101,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#a98f63"
+   },
+   {
+    "name": "Belt",
+    "color": "#5b3a24"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-canvas",
+  "slot": "footwear",
+  "label": "Canvas shoes",
+  "base": "masculine",
+  "triangles": 5252,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#d9ccb2"
+   },
+   {
+    "name": "Sole",
+    "color": "#f3ecdf"
+   }
+  ],
+  "themes": [
+   "muse"
+  ],
+  "lift": 0.012
+ },
+ {
+  "id": "bloom-sage",
+  "slot": "top",
+  "label": "Sage shirt",
+  "base": "masculine",
+  "triangles": 6635,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#9fb08c"
+   },
+   {
+    "name": "Collar",
+    "color": "#8fa17b"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-cream",
+  "slot": "bottom",
+  "label": "Cream pants",
+  "base": "masculine",
+  "triangles": 3133,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f0e7d6"
+   },
+   {
+    "name": "Belt",
+    "color": "#c9b48f"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-knit",
+  "slot": "top",
+  "label": "Soft knit sweater",
+  "base": "masculine",
+  "triangles": 5413,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#e9ddc9"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-jeans",
+  "slot": "bottom",
+  "label": "Light jeans",
+  "base": "masculine",
+  "triangles": 3201,
+  "colors": [
+   {
+    "name": "Denim",
+    "color": "#8299b5"
+   },
+   {
+    "name": "Leather",
+    "color": "#7d5c40"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-lavender",
+  "slot": "top",
+  "label": "Lavender shirt",
+  "base": "masculine",
+  "triangles": 5935,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#bda8dc"
+   },
+   {
+    "name": "Collar",
+    "color": "#ab95cc"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-hoodie",
+  "slot": "top",
+  "label": "Cozy hoodie",
+  "base": "masculine",
+  "triangles": 6971,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#cfc2e2"
+   },
+   {
+    "name": "Pocket",
+    "color": "#c0b1d6"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-joggers",
+  "slot": "bottom",
+  "label": "Soft joggers",
+  "base": "masculine",
+  "triangles": 3832,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#d9d4cb"
+   },
+   {
+    "name": "Cuff",
+    "color": "#c5bfb4"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "dream-ivory",
+  "slot": "top",
+  "label": "Ivory shirt",
+  "base": "masculine",
+  "triangles": 7087,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f7f0e2"
+   },
+   {
+    "name": "Collar",
+    "color": "#ece1cc"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-beige",
+  "slot": "bottom",
+  "label": "Beige pants",
+  "base": "masculine",
+  "triangles": 3183,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#d9c4a5"
+   },
+   {
+    "name": "Belt",
+    "color": "#b59870"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-cardigan",
+  "slot": "outer",
+  "label": "Pastel cardigan",
+  "base": "masculine",
+  "triangles": 5271,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#d7c9e6"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-tee",
+  "slot": "top",
+  "label": "Soft tee",
+  "base": "masculine",
+  "triangles": 4233,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f6efe6"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-robe",
+  "slot": "outer",
+  "label": "Long lounge cardigan",
+  "base": "masculine",
+  "triangles": 6413,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#e6dccb"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-lounge",
+  "slot": "bottom",
+  "label": "Lounge trousers",
+  "base": "masculine",
+  "triangles": 3201,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#e9e1ee"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ }
+]

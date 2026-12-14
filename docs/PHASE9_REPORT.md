@@ -1,0 +1,9 @@
+# Phase 9: reactions and conversation (2026-11-29)
+
+> **Correction (2026-11-29).** Where this report says that walking, waving, dancing, reactions or the desktop companion "work", that meant a re-creation written for this platform, not the original Kannamma's behaviour: it used 5 of her 21 clips, walked too slowly for its own feet, and had no arrival, confetti, startle, sad, shocked or stern scenes. It has been replaced by the original's own engine. See [MIGRATION.md](MIGRATION.md).
+
+**Built:** one pure reaction engine (`shared/reactions.ts`), at most two body animations in ten minutes, none in focus. Text conversation that acts on real reminders, tasks, meetings, focus and the room, asks when unclear, never deletes, and says when it cannot do something. Six personalities, three conversation styles, speaking frequency, animation intensity. Voices: see VOICE_REPORT.md (replaced since); lip movement from spelling, timed to each sentence; blinking, gaze, listening, thinking, speaking. Push-to-talk voice input through Vosk, on this computer.
+
+**Tested:** 12 conversation tests, 3 reaction and lip tests, and the whole thing in the app: mouth shapes measured on the face while speaking (41 movements, 9 shapes in 4 seconds), and a spoken sentence recognised from a fake microphone in 3.5 s. All pass.
+
+**Limits:** it is **rule-based, not a language model**: outside its topics it says it does not understand. Lip shapes are estimated from spelling, because Windows voices give no audio to the app. Voice input was tested with a synthetic voice in silence, not with real people, accents or noise; the small model makes mistakes (low-confidence results are shown for checking). The desktop companion shows cards and reacts, but conversation happens in the app window. The original project's language code was read; its parser overlaps with the new one and nothing was copied.

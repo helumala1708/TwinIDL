@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "bloom",
+  "label": "Bloom",
+  "tagline": "Lavender, leaves, warm lamps.",
+  "fierceness": 2,
+  "ui": {
+    "background": "#efe9f4",
+    "surface": "#faf7fc",
+    "surfaceAlt": "#e0d5ea",
+    "text": "#33283f",
+    "textMuted": "#5f526b",
+    "accent": "#6f4f96",
+    "onAccent": "#ffffff",
+    "brandTwin": "#faf3e4",
+    "brandIdl": "#c3a6ea",
+    "brandPlate": "#33283f",
+    "border": "#cfc0de",
+    "radius": 16,
+    "displayFont": "Georgia, serif",
+    "bodyFont": "Segoe UI, sans-serif",
+    "scheme": "light"
+  },
+  "environment": {
+    "status": "final",
+    "sceneId": "cozy-bedroom",
+    "description": "Cozy bedroom: plants, desk, curtains, fairy lights, lavender and sage",
+    "background": "#e4d9ee",
+    "fog": {
+      "color": "#e4d9ee",
+      "near": 9,
+      "far": 26
+    },
+    "floor": "#a98a78",
+    "props": []
+  },
+  "lighting": {
+    "exposure": 1.0,
+    "ambient": {
+      "sky": "#fff4fb",
+      "ground": "#b8a0a8",
+      "intensity": 1.0
+    },
+    "key": {
+      "color": "#fff0dc",
+      "intensity": 1.15,
+      "position": [
+        2,
+        5,
+        3
+      ]
+    },
+    "rim": {
+      "color": "#ffe0c4",
+      "intensity": 0.6,
+      "position": [
+        -3,
+        3,
+        -3
+      ]
+    }
+  },
+  "materials": {
+    "metalness": 0,
+    "roughness": 0.95,
+    "surfaceFinish": "knit, wood and leaf"
+  },
+  "effects": {
+    "particles": "petals",
+    "count": 36,
+    "color": "#c6a3e6",
+    "speed": 0.2
+  },
+  "notification": {
+    "shape": "rounded",
+    "motion": "drift",
+    "sound": null
+  },
+  "wardrobe": {
+    "feminine": [
+      {
+        "slot": "outer",
+        "itemId": "classic-cardigan",
+        "label": "Lace cardigan"
+      },
+      {
+        "slot": "top",
+        "itemId": "classic-top",
+        "label": "Lace top"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "classic-skirt",
+        "label": "Black skirt"
+      },
+      {
+        "slot": "legwear",
+        "itemId": "classic-tights",
+        "label": "Patterned tights"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "classic-loafers",
+        "label": "Loafers"
+      },
+      {
+        "slot": "outer",
+        "itemId": "bloom-cardigan",
+        "label": "Lavender crochet cardigan"
+      },
+      {
+        "slot": "top",
+        "itemId": "bloom-top",
+        "label": "Crop top"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "bloom-skirt",
+        "label": "Black skirt"
+      },
+      {
+        "slot": "legwear",
+        "itemId": "bloom-stockings",
+        "label": "Floral stockings"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "bloom-loafers",
+        "label": "Platform loafers"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "outer",
+        "itemId": "bloom-cardigan",
+        "label": "Pastel cardigan"
+      },
+      {
+        "slot": "top",
+        "itemId": "bloom-shirt",
+        "label": "Relaxed shirt"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "bloom-trousers",
+        "label": "Casual trousers"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "bloom-sneakers",
+        "label": "Canvas sneakers"
+      }
+    ]
+  },
+  "accessories": {
+    "feminine": [
+      {
+        "slot": "neck",
+        "itemId": "classic-necklace",
+        "label": "Layered necklaces"
+      },
+      {
+        "slot": "wrist",
+        "itemId": "classic-bangles",
+        "label": "Bangles and red thread"
+      },
+      {
+        "slot": "ears",
+        "itemId": "classic-studs",
+        "label": "Pearl studs"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "wrist",
+        "itemId": "bloom-bracelet",
+        "label": "Woven bracelet"
+      }
+    ]
+  }
+}

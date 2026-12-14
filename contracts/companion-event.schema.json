@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kannamma/companion-event",
+  "title": "CompanionEvent",
+  "description": "Something worth telling the user. Each category carries exactly its own actions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "eventId",
+    "dedupeKey",
+    "createdAt",
+    "dueAt",
+    "userInitiated",
+    "priority",
+    "title",
+    "payload"
+  ],
+  "properties": {
+    "eventId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dedupeKey": {
+      "type": "string",
+      "minLength": 1
+    },
+    "createdAt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dueAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "userInitiated": {
+      "type": "boolean"
+    },
+    "priority": {
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "urgent"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "payload": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "joinUrl",
+            "actions"
+          ],
+          "properties": {
+            "category": {
+              "const": "meeting"
+            },
+            "joinUrl": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "actions": {
+              "const": [
+                "join",
+                "snooze",
+                "dismiss"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "taskId",
+            "actions"
+          ],
+          "properties": {
+            "category": {
+              "const": "task"
+            },
+            "taskId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "actions": {
+              "const": [
+                "complete",
+                "snooze",
+                "reschedule"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "messageId",
+            "actions"
+          ],
+          "properties": {
+            "category": {
+              "const": "email"
+            },
+            "messageId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "actions": {
+              "const": [
+                "open",
+                "remind_later",
+                "dismiss"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "actions"
+          ],
+          "properties": {
+            "category": {
+              "const": "briefing"
+            },
+            "actions": {
+              "const": [
+                "open",
+                "dismiss"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kannamma/interruption-preferences",
+  "title": "InterruptionPreferences",
+  "description": "User-overridable limits on unsolicited contact.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "maxUnsolicitedPerHour",
+    "routineCooldownMinutes",
+    "meetingLeadMinutes",
+    "repeatAfterDismissal",
+    "quietHours",
+    "maxLevelByCategory",
+    "urgentAlerts"
+  ],
+  "properties": {
+    "maxUnsolicitedPerHour": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 20
+    },
+    "routineCooldownMinutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 480
+    },
+    "meetingLeadMinutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 60
+    },
+    "repeatAfterDismissal": {
+      "type": "boolean"
+    },
+    "quietHours": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "start",
+        "end"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "start": {
+          "type": "string",
+          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+        },
+        "end": {
+          "type": "string",
+          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+        }
+      }
+    },
+    "maxLevelByCategory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "meeting",
+        "task",
+        "email",
+        "briefing"
+      ],
+      "properties": {
+        "meeting": {
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "task": {
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "email": {
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "briefing": {
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    "urgentAlerts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authorized",
+        "categories",
+        "allowInQuietHours",
+        "allowInFullscreen"
+      ],
+      "properties": {
+        "authorized": {
+          "type": "boolean"
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "meeting",
+              "task",
+              "email"
+            ]
+          },
+          "minItems": 0
+        },
+        "allowInQuietHours": {
+          "type": "boolean"
+        },
+        "allowInFullscreen": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

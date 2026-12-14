@@ -1,0 +1,12 @@
+mediapipe==1.2.3
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+fastapi==0.165.0
+uvicorn==0.55.0
+argon2-cffi==25.1.0
+python-dateutil==4.0.0
+tzdata==2026.6
+vosk==0.3.45
+onnxruntime==1.32.0

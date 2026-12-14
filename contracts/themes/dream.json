@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "dream",
+  "label": "Dream",
+  "tagline": "Ivory, blush, and drifting light.",
+  "fierceness": 1,
+  "ui": {
+    "background": "#fbf3f1",
+    "surface": "#fffaf8",
+    "surfaceAlt": "#f6e1e2",
+    "text": "#463238",
+    "textMuted": "#70565e",
+    "accent": "#a8506c",
+    "onAccent": "#ffffff",
+    "brandTwin": "#6d3145",
+    "brandIdl": "#cc6b83",
+    "brandPlate": "#fffaf8",
+    "border": "#ecd0d3",
+    "radius": 24,
+    "displayFont": "Georgia, serif",
+    "bodyFont": "Segoe UI, sans-serif",
+    "scheme": "light"
+  },
+  "environment": {
+    "status": "final",
+    "sceneId": "dream-lounge",
+    "description": "Dreamy lounge: canopy bed, arched window, soft furniture, drifting clouds",
+    "background": "#fae9e6",
+    "fog": {
+      "color": "#fae9e6",
+      "near": 9,
+      "far": 26
+    },
+    "floor": "#f4e6df",
+    "props": []
+  },
+  "lighting": {
+    "exposure": 1.0,
+    "ambient": {
+      "sky": "#fff7f6",
+      "ground": "#e6c6ca",
+      "intensity": 1.0
+    },
+    "key": {
+      "color": "#fff1e8",
+      "intensity": 1.05,
+      "position": [
+        2,
+        5,
+        4
+      ]
+    },
+    "rim": {
+      "color": "#f3d4ea",
+      "intensity": 0.65,
+      "position": [
+        -3,
+        3,
+        -3
+      ]
+    }
+  },
+  "materials": {
+    "metalness": 0.05,
+    "roughness": 0.7,
+    "surfaceFinish": "satin, tulle and pearl"
+  },
+  "effects": {
+    "particles": "sparkles",
+    "count": 50,
+    "color": "#ffffff",
+    "speed": 0.15
+  },
+  "notification": {
+    "shape": "pill",
+    "motion": "float",
+    "sound": null
+  },
+  "wardrobe": {
+    "feminine": [
+      {
+        "slot": "full",
+        "itemId": "dream-dress",
+        "label": "Pastel dress"
+      },
+      {
+        "slot": "outer",
+        "itemId": "dream-knit",
+        "label": "Soft knit bolero"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "dream-flats",
+        "label": "Comfortable flats"
+      },
+      {
+        "slot": "top",
+        "itemId": "dream-sweater",
+        "label": "Soft sweater"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "dream-trousers",
+        "label": "Relaxed trousers"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "outer",
+        "itemId": "dream-sweater",
+        "label": "Cream sweater"
+      },
+      {
+        "slot": "top",
+        "itemId": "dream-shirt",
+        "label": "Soft pastel shirt"
+      },
+      {
+        "slot": "bottom",
+        "itemId": "dream-trousers",
+        "label": "Relaxed trousers"
+      },
+      {
+        "slot": "footwear",
+        "itemId": "dream-shoes",
+        "label": "Comfortable shoes"
+      }
+    ]
+  },
+  "accessories": {
+    "feminine": [
+      {
+        "slot": "neck",
+        "itemId": "dream-pearls",
+        "label": "Pearl necklace"
+      },
+      {
+        "slot": "ears",
+        "itemId": "dream-earrings",
+        "label": "Pearl drops"
+      },
+      {
+        "slot": "wrist",
+        "itemId": "dream-bracelet",
+        "label": "Fine bracelet"
+      }
+    ],
+    "masculine": [
+      {
+        "slot": "neck",
+        "itemId": "dream-chain",
+        "label": "Fine chain"
+      }
+    ]
+  }
+}

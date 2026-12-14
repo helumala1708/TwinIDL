@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "basic-tee",
+  "slot": "top",
+  "label": "Crew T-shirt",
+  "base": "feminine",
+  "triangles": 4102,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#e8e4dd"
+   }
+  ],
+  "themes": [
+   "rebel",
+   "noir",
+   "muse",
+   "bloom",
+   "dream"
+  ]
+ },
+ {
+  "id": "basic-jeans",
+  "slot": "bottom",
+  "label": "Straight jeans",
+  "base": "feminine",
+  "triangles": 3271,
+  "colors": [
+   {
+    "name": "Denim",
+    "color": "#2f3d55"
+   }
+  ],
+  "themes": [
+   "rebel",
+   "noir",
+   "muse",
+   "bloom",
+   "dream"
+  ]
+ },
+ {
+  "id": "basic-sneakers",
+  "slot": "footwear",
+  "label": "Sneakers",
+  "base": "feminine",
+  "triangles": 5268,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#f2f0ec"
+   },
+   {
+    "name": "Sole",
+    "color": "#d9d5cc"
+   }
+  ],
+  "themes": [
+   "rebel",
+   "noir",
+   "muse",
+   "bloom",
+   "dream"
+  ],
+  "lift": 0.013
+ },
+ {
+  "id": "rebel-jacket",
+  "slot": "outer",
+  "label": "Leather jacket",
+  "base": "feminine",
+  "triangles": 6540,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#1b1719"
+   },
+   {
+    "name": "Leather",
+    "color": "#241d20"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-top",
+  "slot": "top",
+  "label": "Dark fitted top",
+  "base": "feminine",
+  "triangles": 3686,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#2a1216"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-cargo",
+  "slot": "bottom",
+  "label": "Cargo pants",
+  "base": "feminine",
+  "triangles": 3551,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#23211f"
+   },
+   {
+    "name": "Leather",
+    "color": "#151213"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-boots",
+  "slot": "footwear",
+  "label": "Boots",
+  "base": "feminine",
+  "triangles": 5572,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#171315"
+   },
+   {
+    "name": "Sole",
+    "color": "#0f0d0e"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ],
+  "lift": 0.028
+ },
+ {
+  "id": "rebel-chain",
+  "slot": "neck",
+  "label": "Chain necklace",
+  "base": "feminine",
+  "triangles": 1080,
+  "colors": [
+   {
+    "name": "Metal",
+    "color": "#a9adb5"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-cuff",
+  "slot": "wrist",
+  "label": "Leather cuff",
+  "base": "feminine",
+  "triangles": 341,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#1a1516"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "noir-dress",
+  "slot": "full",
+  "label": "Elegant black dress",
+  "base": "feminine",
+  "triangles": 6274,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#14151a"
+   }
+  ],
+  "themes": [
+   "noir"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "noir-trousers",
+  "slot": "bottom",
+  "label": "Tailored trousers",
+  "base": "feminine",
+  "triangles": 3454,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#1d2027"
+   },
+   {
+    "name": "Belt",
+    "color": "#0e0f12"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-blouse",
+  "slot": "top",
+  "label": "Sophisticated blouse",
+  "base": "feminine",
+  "triangles": 5032,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#c9ced8"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-shoes",
+  "slot": "footwear",
+  "label": "Black court shoes",
+  "base": "feminine",
+  "triangles": 5116,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#0f1013"
+   },
+   {
+    "name": "Sole",
+    "color": "#1a1c22"
+   }
+  ],
+  "themes": [
+   "noir"
+  ],
+  "lift": 0.022
+ },
+ {
+  "id": "noir-necklace",
+  "slot": "neck",
+  "label": "Silver necklace",
+  "base": "feminine",
+  "triangles": 1248,
+  "colors": [
+   {
+    "name": "Metal",
+    "color": "#c9ced8"
+   },
+   {
+    "name": "Stone",
+    "color": "#eef2fa"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-earrings",
+  "slot": "ears",
+  "label": "Silver drop earrings",
+  "base": "feminine",
+  "triangles": 336,
+  "colors": [
+   {
+    "name": "Metal",
+    "color": "#c9ced8"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-watch",
+  "slot": "wrist",
+  "label": "Slim watch",
+  "base": "feminine",
+  "triangles": 478,
+  "colors": [
+   {
+    "name": "Metal",
+    "color": "#c9ced8"
+   },
+   {
+    "name": "Dial",
+    "color": "#14161b"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "muse-cardigan",
+  "slot": "outer",
+  "label": "Neutral cardigan",
+  "base": "feminine",
+  "triangles": 5199,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#cbb596"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-blouse",
+  "slot": "top",
+  "label": "Cream blouse",
+  "base": "feminine",
+  "triangles": 4218,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f1e7d3"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-skirt",
+  "slot": "bottom",
+  "label": "Pleated skirt",
+  "base": "feminine",
+  "triangles": 6148,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8a6a44"
+   },
+   {
+    "name": "Waistband",
+    "color": "#6d5233"
+   }
+  ],
+  "themes": [
+   "muse"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "muse-trousers",
+  "slot": "bottom",
+  "label": "Tailored trousers",
+  "base": "feminine",
+  "triangles": 3536,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#a58c68"
+   },
+   {
+    "name": "Belt",
+    "color": "#5b3a24"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-loafers",
+  "slot": "footwear",
+  "label": "Loafers",
+  "base": "feminine",
+  "triangles": 5178,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#6b432a"
+   },
+   {
+    "name": "Sole",
+    "color": "#3b2718"
+   }
+  ],
+  "themes": [
+   "muse"
+  ],
+  "lift": 0.016
+ },
+ {
+  "id": "muse-pearls",
+  "slot": "neck",
+  "label": "Pearl necklace",
+  "base": "feminine",
+  "triangles": 7728,
+  "colors": [
+   {
+    "name": "Pearls",
+    "color": "#f4ead9"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-watch",
+  "slot": "wrist",
+  "label": "Leather strap watch",
+  "base": "feminine",
+  "triangles": 478,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#6b432a"
+   },
+   {
+    "name": "Metal",
+    "color": "#c9a15e"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "bloom-cardigan",
+  "slot": "outer",
+  "label": "Lavender crochet cardigan",
+  "base": "feminine",
+  "triangles": 5149,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#b79ad6"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-top",
+  "slot": "top",
+  "label": "Crop top",
+  "base": "feminine",
+  "triangles": 2820,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#d9c6ea"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-skirt",
+  "slot": "bottom",
+  "label": "Black skirt",
+  "base": "feminine",
+  "triangles": 3276,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#17151c"
+   },
+   {
+    "name": "Waistband",
+    "color": "#17151c"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "bloom-stockings",
+  "slot": "legwear",
+  "label": "Floral stockings",
+  "base": "feminine",
+  "triangles": 6802,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#3b3442"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-loafers",
+  "slot": "footwear",
+  "label": "Platform loafers",
+  "base": "feminine",
+  "triangles": 5190,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#1b181d"
+   },
+   {
+    "name": "Sole",
+    "color": "#131115"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ],
+  "lift": 0.03
+ },
+ {
+  "id": "dream-dress",
+  "slot": "full",
+  "label": "Pastel dress",
+  "base": "feminine",
+  "triangles": 6198,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f1c9d2"
+   }
+  ],
+  "themes": [
+   "dream"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "dream-knit",
+  "slot": "outer",
+  "label": "Soft knit bolero",
+  "base": "feminine",
+  "triangles": 4192,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#fff4ec"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-sweater",
+  "slot": "top",
+  "label": "Soft sweater",
+  "base": "feminine",
+  "triangles": 5191,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#e9dcf2"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-trousers",
+  "slot": "bottom",
+  "label": "Relaxed trousers",
+  "base": "feminine",
+  "triangles": 3271,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f3e6dc"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-flats",
+  "slot": "footwear",
+  "label": "Comfortable flats",
+  "base": "feminine",
+  "triangles": 5102,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#f3d4d8"
+   },
+   {
+    "name": "Sole",
+    "color": "#e9d3c6"
+   }
+  ],
+  "themes": [
+   "dream"
+  ],
+  "lift": 0.01
+ },
+ {
+  "id": "dream-pearls",
+  "slot": "neck",
+  "label": "Pearl necklace",
+  "base": "feminine",
+  "triangles": 8736,
+  "colors": [
+   {
+    "name": "Pearls",
+    "color": "#fff4ee"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-earrings",
+  "slot": "ears",
+  "label": "Pearl drops",
+  "base": "feminine",
+  "triangles": 336,
+  "colors": [
+   {
+    "name": "Pearls",
+    "color": "#fff4ee"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-bracelet",
+  "slot": "wrist",
+  "label": "Fine bracelet",
+  "base": "feminine",
+  "triangles": 293,
+  "colors": [
+   {
+    "name": "Metal",
+    "color": "#e0bd86"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "rebel-graphic",
+  "slot": "top",
+  "label": "Oversized graphic tee",
+  "base": "feminine",
+  "triangles": 5350,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#1c1a1b"
+   },
+   {
+    "name": "Print",
+    "color": "#a3122c"
+   },
+   {
+    "name": "Print 2",
+    "color": "#d9d4d0"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-shorts",
+  "slot": "bottom",
+  "label": "Denim shorts",
+  "base": "feminine",
+  "triangles": 1467,
+  "colors": [
+   {
+    "name": "Denim",
+    "color": "#23262c"
+   },
+   {
+    "name": "Leather",
+    "color": "#151213"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-combat",
+  "slot": "footwear",
+  "label": "Combat boots",
+  "base": "feminine",
+  "triangles": 5656,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#121011"
+   },
+   {
+    "name": "Sole",
+    "color": "#0c0b0b"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ],
+  "lift": 0.034
+ },
+ {
+  "id": "rebel-crop",
+  "slot": "top",
+  "label": "Black crop top",
+  "base": "feminine",
+  "triangles": 2554,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#151315"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-wide",
+  "slot": "bottom",
+  "label": "Wide-leg trousers",
+  "base": "feminine",
+  "triangles": 3568,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#1b191b"
+   },
+   {
+    "name": "Leather",
+    "color": "#0e0c0d"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-hightops",
+  "slot": "footwear",
+  "label": "High-top sneakers",
+  "base": "feminine",
+  "triangles": 5416,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#191718"
+   },
+   {
+    "name": "Sole",
+    "color": "#e6e2de"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ],
+  "lift": 0.018
+ },
+ {
+  "id": "rebel-denim",
+  "slot": "outer",
+  "label": "Denim jacket",
+  "base": "feminine",
+  "triangles": 6192,
+  "colors": [
+   {
+    "name": "Denim",
+    "color": "#39465a"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-mini",
+  "slot": "bottom",
+  "label": "Dark skirt",
+  "base": "feminine",
+  "triangles": 3276,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#191619"
+   },
+   {
+    "name": "Waistband",
+    "color": "#131013"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "rebel-tights",
+  "slot": "legwear",
+  "label": "Black tights",
+  "base": "feminine",
+  "triangles": 6802,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#151214"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-ankle",
+  "slot": "footwear",
+  "label": "Ankle boots",
+  "base": "feminine",
+  "triangles": 5416,
+  "colors": [
+   {
+    "name": "Leather",
+    "color": "#161214"
+   },
+   {
+    "name": "Sole",
+    "color": "#0d0b0c"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ],
+  "lift": 0.03
+ },
+ {
+  "id": "rebel-street",
+  "slot": "top",
+  "label": "Crimson streetwear top",
+  "base": "feminine",
+  "triangles": 6647,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8f1228"
+   },
+   {
+    "name": "Pocket",
+    "color": "#7a0e21"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "rebel-slim",
+  "slot": "bottom",
+  "label": "Black slim trousers",
+  "base": "feminine",
+  "triangles": 3410,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#171517"
+   },
+   {
+    "name": "Leather",
+    "color": "#0e0c0d"
+   }
+  ],
+  "themes": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "noir-blazer",
+  "slot": "outer",
+  "label": "Black blazer",
+  "base": "feminine",
+  "triangles": 6881,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#15171c"
+   },
+   {
+    "name": "Lapel",
+    "color": "#0f1014"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-shell",
+  "slot": "top",
+  "label": "Silver shell top",
+  "base": "feminine",
+  "triangles": 3288,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#b9bec8"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-pencil",
+  "slot": "bottom",
+  "label": "Fitted skirt",
+  "base": "feminine",
+  "triangles": 3270,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#17191e"
+   },
+   {
+    "name": "Waistband",
+    "color": "#101116"
+   }
+  ],
+  "themes": [
+   "noir"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "noir-evening",
+  "slot": "top",
+  "label": "Evening top",
+  "base": "feminine",
+  "triangles": 3072,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#24262d"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-maxi",
+  "slot": "bottom",
+  "label": "Long evening skirt",
+  "base": "feminine",
+  "triangles": 4428,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#121318"
+   },
+   {
+    "name": "Waistband",
+    "color": "#8d929c"
+   }
+  ],
+  "themes": [
+   "noir"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "noir-highneck",
+  "slot": "top",
+  "label": "High-neck top",
+  "base": "feminine",
+  "triangles": 5319,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#2a2d34"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "noir-wide",
+  "slot": "bottom",
+  "label": "Wide-leg trousers",
+  "base": "feminine",
+  "triangles": 3568,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#d5d7db"
+   },
+   {
+    "name": "Belt",
+    "color": "#0e0f12"
+   }
+  ],
+  "themes": [
+   "noir"
+  ]
+ },
+ {
+  "id": "muse-linen",
+  "slot": "top",
+  "label": "Linen blouse",
+  "base": "feminine",
+  "triangles": 6361,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f3ead8"
+   },
+   {
+    "name": "Collar",
+    "color": "#e6d9bf"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-sweater",
+  "slot": "top",
+  "label": "Earth-tone sweater",
+  "base": "feminine",
+  "triangles": 5206,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#a0623d"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-long",
+  "slot": "bottom",
+  "label": "Long skirt",
+  "base": "feminine",
+  "triangles": 8644,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#d8c5a3"
+   },
+   {
+    "name": "Waistband",
+    "color": "#c4ae88"
+   }
+  ],
+  "themes": [
+   "muse"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "muse-vintage",
+  "slot": "top",
+  "label": "Vintage shirt",
+  "base": "feminine",
+  "triangles": 5549,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8d7a52"
+   },
+   {
+    "name": "Collar",
+    "color": "#7d6b46"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-wide",
+  "slot": "bottom",
+  "label": "Wide-leg pants",
+  "base": "feminine",
+  "triangles": 3568,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#5f4630"
+   },
+   {
+    "name": "Belt",
+    "color": "#3b2718"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-smock",
+  "slot": "outer",
+  "label": "Studio smock",
+  "base": "feminine",
+  "triangles": 6206,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8f9a86"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-studio",
+  "slot": "top",
+  "label": "Striped studio top",
+  "base": "feminine",
+  "triangles": 4721,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#efe6d4"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-crop",
+  "slot": "bottom",
+  "label": "Cropped trousers",
+  "base": "feminine",
+  "triangles": 3050,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#6e7660"
+   }
+  ],
+  "themes": [
+   "muse"
+  ]
+ },
+ {
+  "id": "muse-canvas",
+  "slot": "footwear",
+  "label": "Canvas shoes",
+  "base": "feminine",
+  "triangles": 5240,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#e9dfca"
+   },
+   {
+    "name": "Sole",
+    "color": "#f6f1e6"
+   }
+  ],
+  "themes": [
+   "muse"
+  ],
+  "lift": 0.012
+ },
+ {
+  "id": "bloom-sage",
+  "slot": "outer",
+  "label": "Sage cardigan",
+  "base": "feminine",
+  "triangles": 5003,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#9fb08c"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-cami",
+  "slot": "top",
+  "label": "Cream top",
+  "base": "feminine",
+  "triangles": 3338,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f6efe0"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-sage-skirt",
+  "slot": "bottom",
+  "label": "Sage skirt",
+  "base": "feminine",
+  "triangles": 3276,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#8ba077"
+   },
+   {
+    "name": "Waistband",
+    "color": "#7c9169"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "bloom-knit",
+  "slot": "top",
+  "label": "Cream knit top",
+  "base": "feminine",
+  "triangles": 4773,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#f4ead6"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-trousers",
+  "slot": "bottom",
+  "label": "Pastel trousers",
+  "base": "feminine",
+  "triangles": 3536,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#cbb7e0"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-dress",
+  "slot": "full",
+  "label": "Floral dress",
+  "base": "feminine",
+  "triangles": 6608,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#c9d3b4"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "bloom-easy",
+  "slot": "top",
+  "label": "Lavender oversized top",
+  "base": "feminine",
+  "triangles": 4650,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#b9a1da"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-culottes",
+  "slot": "bottom",
+  "label": "Soft culottes",
+  "base": "feminine",
+  "triangles": 2726,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f1e9dc"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ]
+ },
+ {
+  "id": "bloom-canvas",
+  "slot": "footwear",
+  "label": "Canvas sneakers",
+  "base": "feminine",
+  "triangles": 5276,
+  "colors": [
+   {
+    "name": "Upper",
+    "color": "#efe6f4"
+   },
+   {
+    "name": "Sole",
+    "color": "#faf6ee"
+   }
+  ],
+  "themes": [
+   "bloom"
+  ],
+  "lift": 0.014
+ },
+ {
+  "id": "dream-ivory",
+  "slot": "full",
+  "label": "Ivory dress",
+  "base": "feminine",
+  "triangles": 6390,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f5eddf"
+   }
+  ],
+  "themes": [
+   "dream"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "dream-cardigan",
+  "slot": "outer",
+  "label": "Blush cardigan",
+  "base": "feminine",
+  "triangles": 4807,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#e9b9bd"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-cami",
+  "slot": "top",
+  "label": "Ivory camisole",
+  "base": "feminine",
+  "triangles": 3168,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f8f0e6"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-flow",
+  "slot": "bottom",
+  "label": "Flowing skirt",
+  "base": "feminine",
+  "triangles": 8684,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f3e4dc"
+   },
+   {
+    "name": "Waistband",
+    "color": "#e9d3c9"
+   }
+  ],
+  "themes": [
+   "dream"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "dream-knit-skirt",
+  "slot": "bottom",
+  "label": "Knit skirt",
+  "base": "feminine",
+  "triangles": 3276,
+  "colors": [
+   {
+    "name": "Yarn",
+    "color": "#d9cbe8"
+   },
+   {
+    "name": "Waistband",
+    "color": "#cbbadd"
+   }
+  ],
+  "themes": [
+   "dream"
+  ],
+  "skirt": true
+ },
+ {
+  "id": "dream-blouse",
+  "slot": "top",
+  "label": "Cream blouse",
+  "base": "feminine",
+  "triangles": 6825,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#faf1e2"
+   },
+   {
+    "name": "Collar",
+    "color": "#f1e3cd"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-robe",
+  "slot": "outer",
+  "label": "Long lounge robe",
+  "base": "feminine",
+  "triangles": 5346,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#e7dcef"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ },
+ {
+  "id": "dream-lounge",
+  "slot": "bottom",
+  "label": "Lounge trousers",
+  "base": "feminine",
+  "triangles": 3454,
+  "colors": [
+   {
+    "name": "Fabric",
+    "color": "#f0e7f2"
+   }
+  ],
+  "themes": [
+   "dream"
+  ]
+ }
+]

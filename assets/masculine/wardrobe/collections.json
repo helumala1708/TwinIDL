@@ -1,0 +1,263 @@
+{
+ "rebel": [
+  {
+   "id": "rebel-1",
+   "name": "Leather and cargo",
+   "outfit": {
+    "outer": "rebel-jacket",
+    "top": "rebel-tee",
+    "bottom": "rebel-cargo",
+    "footwear": "rebel-boots",
+    "neck": "rebel-chain",
+    "wrist": "rebel-cuff"
+   }
+  },
+  {
+   "id": "rebel-2",
+   "name": "Graphic and worn jeans",
+   "outfit": {
+    "top": "rebel-graphic",
+    "bottom": "rebel-jeans",
+    "footwear": "rebel-hightops",
+    "neck": "rebel-chain"
+   }
+  },
+  {
+   "id": "rebel-3",
+   "name": "Hoodie and joggers",
+   "outfit": {
+    "top": "rebel-hoodie",
+    "bottom": "rebel-joggers",
+    "footwear": "rebel-hightops"
+   }
+  },
+  {
+   "id": "rebel-4",
+   "name": "Denim and boots",
+   "outfit": {
+    "outer": "rebel-denim",
+    "top": "rebel-tee",
+    "bottom": "rebel-black",
+    "footwear": "rebel-boots",
+    "wrist": "rebel-cuff"
+   }
+  },
+  {
+   "id": "rebel-5",
+   "name": "Crimson bomber",
+   "outfit": {
+    "outer": "rebel-bomber",
+    "top": "rebel-tee",
+    "bottom": "rebel-joggers",
+    "footwear": "rebel-boots"
+   }
+  }
+ ],
+ "noir": [
+  {
+   "id": "noir-1",
+   "name": "Dark blazer",
+   "outfit": {
+    "outer": "noir-blazer",
+    "top": "noir-shirt",
+    "bottom": "noir-trousers",
+    "footwear": "noir-shoes",
+    "wrist": "noir-watch"
+   }
+  },
+  {
+   "id": "noir-2",
+   "name": "Black fitted shirt",
+   "outfit": {
+    "top": "noir-shirt",
+    "bottom": "noir-formal",
+    "footwear": "noir-shoes",
+    "wrist": "noir-watch"
+   }
+  },
+  {
+   "id": "noir-3",
+   "name": "Charcoal turtleneck",
+   "outfit": {
+    "top": "noir-turtleneck",
+    "bottom": "noir-formal",
+    "footwear": "noir-shoes"
+   }
+  },
+  {
+   "id": "noir-4",
+   "name": "Polo and tailoring",
+   "outfit": {
+    "top": "noir-polo",
+    "bottom": "noir-trousers",
+    "footwear": "noir-shoes",
+    "wrist": "noir-watch"
+   }
+  },
+  {
+   "id": "noir-5",
+   "name": "Evening",
+   "outfit": {
+    "outer": "noir-dinner",
+    "top": "noir-dress-shirt",
+    "bottom": "noir-trousers",
+    "footwear": "noir-shoes",
+    "wrist": "noir-watch"
+   }
+  }
+ ],
+ "muse": [
+  {
+   "id": "muse-1",
+   "name": "Vintage cardigan",
+   "outfit": {
+    "outer": "muse-knit",
+    "top": "muse-shirt",
+    "bottom": "muse-trousers",
+    "footwear": "muse-loafers",
+    "wrist": "muse-watch"
+   }
+  },
+  {
+   "id": "muse-2",
+   "name": "Knit and tailoring",
+   "outfit": {
+    "top": "muse-sweater",
+    "bottom": "muse-trousers",
+    "footwear": "muse-loafers",
+    "wrist": "muse-watch"
+   }
+  },
+  {
+   "id": "muse-3",
+   "name": "Linen and relaxed",
+   "outfit": {
+    "top": "muse-linen",
+    "bottom": "muse-relaxed",
+    "footwear": "muse-canvas"
+   }
+  },
+  {
+   "id": "muse-4",
+   "name": "Earth-tone jacket",
+   "outfit": {
+    "outer": "muse-jacket",
+    "top": "muse-shirt",
+    "bottom": "muse-chinos",
+    "footwear": "muse-loafers"
+   }
+  },
+  {
+   "id": "muse-5",
+   "name": "In the studio",
+   "outfit": {
+    "top": "muse-band",
+    "bottom": "muse-chinos",
+    "footwear": "muse-canvas",
+    "wrist": "muse-watch"
+   }
+  }
+ ],
+ "bloom": [
+  {
+   "id": "bloom-1",
+   "name": "Pastel cardigan",
+   "outfit": {
+    "outer": "bloom-cardigan",
+    "top": "bloom-shirt",
+    "bottom": "bloom-trousers",
+    "footwear": "bloom-sneakers",
+    "wrist": "bloom-bracelet"
+   }
+  },
+  {
+   "id": "bloom-2",
+   "name": "Sage and cream",
+   "outfit": {
+    "top": "bloom-sage",
+    "bottom": "bloom-cream",
+    "footwear": "bloom-sneakers"
+   }
+  },
+  {
+   "id": "bloom-3",
+   "name": "Knit and jeans",
+   "outfit": {
+    "top": "bloom-knit",
+    "bottom": "bloom-jeans",
+    "footwear": "bloom-sneakers",
+    "wrist": "bloom-bracelet"
+   }
+  },
+  {
+   "id": "bloom-4",
+   "name": "Lavender casual",
+   "outfit": {
+    "top": "bloom-lavender",
+    "bottom": "bloom-trousers",
+    "footwear": "bloom-sneakers"
+   }
+  },
+  {
+   "id": "bloom-5",
+   "name": "Cozy",
+   "outfit": {
+    "top": "bloom-hoodie",
+    "bottom": "bloom-joggers",
+    "footwear": "bloom-sneakers"
+   }
+  }
+ ],
+ "dream": [
+  {
+   "id": "dream-1",
+   "name": "Cream sweater",
+   "outfit": {
+    "outer": "dream-sweater",
+    "top": "dream-shirt",
+    "bottom": "dream-trousers",
+    "footwear": "dream-shoes",
+    "neck": "dream-chain"
+   }
+  },
+  {
+   "id": "dream-2",
+   "name": "Ivory and beige",
+   "outfit": {
+    "top": "dream-ivory",
+    "bottom": "dream-beige",
+    "footwear": "dream-shoes"
+   }
+  },
+  {
+   "id": "dream-3",
+   "name": "Pastel cardigan",
+   "outfit": {
+    "outer": "dream-cardigan",
+    "top": "dream-tee",
+    "bottom": "dream-beige",
+    "footwear": "dream-shoes"
+   }
+  },
+  {
+   "id": "dream-4",
+   "name": "Soft blue",
+   "outfit": {
+    "top": "dream-shirt",
+    "bottom": "dream-trousers",
+    "footwear": "dream-shoes",
+    "neck": "dream-chain"
+   }
+  },
+  {
+   "id": "dream-5",
+   "name": "Elegant lounge",
+   "outfit": {
+    "outer": "dream-robe",
+    "top": "dream-tee",
+    "bottom": "dream-lounge",
+    "footwear": "dream-shoes"
+   }
+  }
+ ]
+}

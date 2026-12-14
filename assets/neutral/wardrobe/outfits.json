@@ -1,0 +1,43 @@
+{
+ "rebel": {
+  "outer": "rebel-jacket",
+  "top": "rebel-top",
+  "bottom": "rebel-cargo",
+  "footwear": "rebel-boots",
+  "neck": "rebel-chain",
+  "wrist": "rebel-cuff"
+ },
+ "noir": {
+  "full": "noir-dress",
+  "footwear": "noir-shoes",
+  "neck": "noir-necklace",
+  "ears": "noir-earrings",
+  "wrist": "noir-watch"
+ },
+ "muse": {
+  "outer": "muse-cardigan",
+  "top": "muse-blouse",
+  "bottom": "muse-skirt",
+  "footwear": "muse-loafers",
+  "neck": "muse-pearls",
+  "wrist": "muse-watch"
+ },
+ "bloom": {
+  "outer": "classic-cardigan",
+  "top": "classic-top",
+  "bottom": "classic-skirt",
+  "legwear": "classic-tights",
+  "footwear": "classic-loafers",
+  "neck": "classic-necklace",
+  "wrist": "classic-bangles",
+  "ears": "classic-studs"
+ },
+ "dream": {
+  "full": "dream-dress",
+  "outer": "dream-knit",
+  "footwear": "dream-flats",
+  "neck": "dream-pearls",
+  "ears": "dream-earrings",
+  "wrist": "dream-bracelet"
+ }
+}

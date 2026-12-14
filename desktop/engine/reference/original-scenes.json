@@ -1,0 +1,15 @@
+{
+  "source": "Kannama_agent, H5, recorded at runtime on 2026-11-29 from an unmodified copy (--demo --qa --mute --character=head73h5). state/anim/mood in order.",
+  "walkSpeed": 0.99, "sadWalkSpeed": 0.72, "fidgetAfterSeconds": 9, "framesWhileHidden": 0, "confetti": 50,
+  "arrive": ["entering/walk/neutral", "entering/idle/neutral", "asking/wave/neutral", "asking/talk/neutral", "waiting/idle/neutral"],
+  "fidget": ["waiting/idle/neutral", "waiting/lookAround/neutral"],
+  "poke": ["react/shocked"],
+  "done": ["reacting/idle/happy", "reacting/jump/happy", "reacting/dance|hipHop/happy", "reacting/wave/happy", "leaving/walk/happy", "hidden/idle/neutral"],
+  "not_yet": ["reacting/sadIdle/sad", "reacting/sadWalk/sad", "reacting/sadIdle/sad", "leaving/sadWalk/sad", "hidden/idle/neutral"],
+  "forgot": ["reacting/surprised/shocked", "reacting/surprised/stern", "reacting/argue/stern", "leaving/walk/neutral", "hidden/idle/neutral"],
+  "moods": {
+    "happy": { "X_SmileGentle": 0.5, "X_LidSmileLeft": 1 }, "sad": { "X_BlinkLeft": 0.39 }, "shocked": { "X_EyeWideLeft": 0.5 },
+    "encouraging": { "X_SmileGentle": 0.35, "X_EyeWideLeft": 0.1 }, "sleeping": { "X_BlinkLeft": 1 }
+  },
+  "headTurnDegrees": 24, "poke_line": "Eek!"
+}

@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "kannamma/expression-state",
+  "title": "ExpressionState",
+  "description": "Per-frame, never persisted.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "weights"
+  ],
+  "properties": {
+    "weights": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "X_BlinkLeft": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BlinkRight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowUpL": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowDownL": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowUpR": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowDownR": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_JawOpen": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_SmileGentle": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_CheekRaiseL": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_CheekRaiseR": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LipPress": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_MouthClose": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_SmileLeft": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_SmileRight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LipPucker": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LipFunnel": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_MouthWide": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_UpperLipRaise": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LowerLipDepress": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LowerLipTuck": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_SquintLeft": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_EyeWideLeft": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_SquintRight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_EyeWideRight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowInnerUp": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowOuterUpLeft": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowDownLeft": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowOuterUpRight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_BrowDownRight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LidSmileLeft": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LidSmileRight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LookLeft": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LookRight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LookUp": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "X_LookDown": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# Phases 7 and 8: dashboard, reminders, interruptions, desktop mode (2026-11-29)
+
+> **Correction (2026-11-29).** Where this report says that walking, waving, dancing, reactions or the desktop companion "work", that meant a re-creation written for this platform, not the original Kannamma's behaviour: it used 5 of her 21 clips, walked too slowly for its own feet, and had no arrival, confetti, startle, sad, shocked or stern scenes. It has been replaced by the original's own engine. See [MIGRATION.md](MIGRATION.md).
+
+**Built:** dashboard (greeting, schedule, upcoming, tasks, reminders, important email, focus timer, briefing, companion status, quick actions). Reminders: create, edit, delete, complete, snooze, reschedule, dismiss, repeat, history; plain language, by rules; unclear input becomes a question. Time zones and clock changes handled. Dismissing never completes the task. Context actions per kind. One interruption engine (`backend/server/interrupt.py`, pure), levels 0 to 3. Transparent desktop companion: click-through by shape, draggable, size, tray, summon and hide, hidden from screen capture by default, steps aside for fullscreen; a watchdog returns to click-through if its page hangs.
+
+**Tested:** parser (9), reminders and interruptions (31, including a simulated day with 120 reminders that never exceeds two appearances in any hour and never repeats an alert), and both features driven through the real windows. All pass.
+
+**Limits:** fullscreen and presentation detection was tested with simulated input and one live reading, not with a range of real games and players. Screen-capture hiding uses the Windows content-protection flag and was not checked in meeting software. "Busy typing" means continuous keyboard or mouse input. Cross-monitor dragging with mixed scaling is untested. The plain-language parser is English only.
